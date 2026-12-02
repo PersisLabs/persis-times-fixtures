@@ -1,0 +1,7 @@
+name: persis_times_parity
+description: Generator fixture uji paritas TS vs package Dart persis_times.
+publish_to: none
+environment:
+  sdk: ^3.8.1
+dependencies:
+  persis_times: 1.0.47

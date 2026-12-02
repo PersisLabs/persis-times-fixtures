@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+        with:
+          sdk: 3.10.8
+      - name: Analisis generator
+        working-directory: generator
+        run: dart pub get && dart analyze bin lib
+      - name: Hasilkan ulang fixture di Linux
+        run: ./generate.sh "$RUNNER_TEMP/regen"
+      - name: Bandingkan dengan fixture yang di-commit
+        working-directory: generator
+        run: dart run bin/verify.dart ../fixtures "$RUNNER_TEMP/regen"
+      - name: Manifest harus mutakhir
+        working-directory: generator
+        run: |
+          dart run bin/manifest.dart ../fixtures "$RUNNER_TEMP/manifest.json"
+          diff -u ../manifest.json "$RUNNER_TEMP/manifest.json"

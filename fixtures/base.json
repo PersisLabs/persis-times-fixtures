@@ -1,0 +1,13937 @@
+[
+ {
+  "fn": "kmjd",
+  "args": [
+   1,
+   1,
+   -1000,
+   0.0,
+   7.0
+  ],
+  "result": 1355807.2083333333
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   1,
+   1,
+   -1000,
+   12.5,
+   7.0
+  ],
+  "result": 1355807.7291666667
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   1,
+   1,
+   -1000,
+   23.99,
+   7.0
+  ],
+  "result": 1355808.2079166668
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   15,
+   10,
+   1582,
+   0.0,
+   7.0
+  ],
+  "result": 2299160.2083333335
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   15,
+   10,
+   1582,
+   12.5,
+   7.0
+  ],
+  "result": 2299160.7291666665
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   15,
+   10,
+   1582,
+   23.99,
+   7.0
+  ],
+  "result": 2299161.2079166668
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   4,
+   10,
+   1582,
+   0.0,
+   7.0
+  ],
+  "result": 2299159.2083333335
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   4,
+   10,
+   1582,
+   12.5,
+   7.0
+  ],
+  "result": 2299159.7291666665
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   4,
+   10,
+   1582,
+   23.99,
+   7.0
+  ],
+  "result": 2299160.2079166668
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   1,
+   1,
+   1900,
+   0.0,
+   7.0
+  ],
+  "result": 2415020.2083333335
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   1,
+   1,
+   1900,
+   12.5,
+   7.0
+  ],
+  "result": 2415020.7291666665
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   1,
+   1,
+   1900,
+   23.99,
+   7.0
+  ],
+  "result": 2415021.2079166668
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   17,
+   8,
+   1945,
+   0.0,
+   7.0
+  ],
+  "result": 2431684.2083333335
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   17,
+   8,
+   1945,
+   12.5,
+   7.0
+  ],
+  "result": 2431684.7291666665
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   17,
+   8,
+   1945,
+   23.99,
+   7.0
+  ],
+  "result": 2431685.2079166668
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   1,
+   1,
+   2000,
+   0.0,
+   7.0
+  ],
+  "result": 2451544.2083333335
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   1,
+   1,
+   2000,
+   12.5,
+   7.0
+  ],
+  "result": 2451544.7291666665
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   1,
+   1,
+   2000,
+   23.99,
+   7.0
+  ],
+  "result": 2451545.2079166668
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   29,
+   2,
+   2024,
+   0.0,
+   7.0
+  ],
+  "result": 2460369.2083333335
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   29,
+   2,
+   2024,
+   12.5,
+   7.0
+  ],
+  "result": 2460369.7291666665
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   29,
+   2,
+   2024,
+   23.99,
+   7.0
+  ],
+  "result": 2460370.2079166668
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   20,
+   3,
+   2025,
+   0.0,
+   7.0
+  ],
+  "result": 2460754.2083333335
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   20,
+   3,
+   2025,
+   12.5,
+   7.0
+  ],
+  "result": 2460754.7291666665
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   20,
+   3,
+   2025,
+   23.99,
+   7.0
+  ],
+  "result": 2460755.2079166668
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   2,
+   12,
+   2026,
+   0.0,
+   7.0
+  ],
+  "result": 2461376.2083333335
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   2,
+   12,
+   2026,
+   12.5,
+   7.0
+  ],
+  "result": 2461376.7291666665
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   2,
+   12,
+   2026,
+   23.99,
+   7.0
+  ],
+  "result": 2461377.2079166668
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   31,
+   12,
+   2100,
+   0.0,
+   7.0
+  ],
+  "result": 2488433.2083333335
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   31,
+   12,
+   2100,
+   12.5,
+   7.0
+  ],
+  "result": 2488433.7291666665
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   31,
+   12,
+   2100,
+   23.99,
+   7.0
+  ],
+  "result": 2488434.2079166668
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   1,
+   6,
+   3500,
+   0.0,
+   7.0
+  ],
+  "result": 2999559.2083333335
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   1,
+   6,
+   3500,
+   12.5,
+   7.0
+  ],
+  "result": 2999559.7291666665
+ },
+ {
+  "fn": "kmjd",
+  "args": [
+   1,
+   6,
+   3500,
+   23.99,
+   7.0
+  ],
+  "result": 2999560.2079166668
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   0.0,
+   7.0,
+   ""
+  ],
+  "result": "Senin, 1 Januari -4712"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   0.0,
+   7.0,
+   "TGLM"
+  ],
+  "result": "1"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   0.0,
+   7.0,
+   "BLNM"
+  ],
+  "result": "1"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   0.0,
+   7.0,
+   "THNM"
+  ],
+  "result": "-4712"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   0.0,
+   7.0,
+   "NMBLNM"
+  ],
+  "result": "Januari"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   0.0,
+   7.0,
+   "NMHRM"
+  ],
+  "result": "Senin"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   0.0,
+   7.0,
+   "THNMHYNS"
+  ],
+  "result": "Senin, 1 Januari 4713 SM"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   0.0,
+   7.0,
+   "THNMAYNS"
+  ],
+  "result": "Senin, 1 Januari -4712"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   0.0,
+   7.0,
+   "JAMDES"
+  ],
+  "result": "19.0"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   0.0,
+   7.0,
+   "FRACDAY"
+  ],
+  "result": "0.7916666666666667"
+ },
+ {
+  "fn": "deltaT",
+  "args": [
+   0.0
+  ],
+  "result": 135937.9290911221
+ },
+ {
+  "fn": "deltaT2",
+  "args": [
+   0.0
+  ],
+  "result": 136512.73493888887
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   1,
+   ""
+  ],
+  "result": "Senin, 17 Syaban -5498"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   1,
+   "HRH"
+  ],
+  "result": "Senin"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   1,
+   "TGLH"
+  ],
+  "result": 17
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   1,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   1,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   1,
+   "THNH"
+  ],
+  "result": -5498
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   2,
+   ""
+  ],
+  "result": "Senin, 17 Syaban -5498"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   2,
+   "HRH"
+  ],
+  "result": "Senin"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   2,
+   "TGLH"
+  ],
+  "result": 17
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   2,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   2,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   2,
+   "THNH"
+  ],
+  "result": -5498
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   3,
+   ""
+  ],
+  "result": "Senin, 17 Syaban -5498"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   3,
+   "HRH"
+  ],
+  "result": "Senin"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   3,
+   "TGLH"
+  ],
+  "result": 17
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   3,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   3,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   3,
+   "THNH"
+  ],
+  "result": -5498
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   4,
+   ""
+  ],
+  "result": "Senin, 17 Syaban -5498"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   4,
+   "HRH"
+  ],
+  "result": "Senin"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   4,
+   "TGLH"
+  ],
+  "result": 17
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   4,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   4,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   1,
+   4,
+   "THNH"
+  ],
+  "result": -5498
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   1,
+   ""
+  ],
+  "result": "Senin, 16 Syaban -5498"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   1,
+   "HRH"
+  ],
+  "result": "Senin"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   1,
+   "TGLH"
+  ],
+  "result": 16
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   1,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   1,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   1,
+   "THNH"
+  ],
+  "result": -5498
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   2,
+   ""
+  ],
+  "result": "Senin, 16 Syaban -5498"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   2,
+   "HRH"
+  ],
+  "result": "Senin"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   2,
+   "TGLH"
+  ],
+  "result": 16
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   2,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   2,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   2,
+   "THNH"
+  ],
+  "result": -5498
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   3,
+   ""
+  ],
+  "result": "Senin, 16 Syaban -5498"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   3,
+   "HRH"
+  ],
+  "result": "Senin"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   3,
+   "TGLH"
+  ],
+  "result": 16
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   3,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   3,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   3,
+   "THNH"
+  ],
+  "result": -5498
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   4,
+   ""
+  ],
+  "result": "Senin, 16 Syaban -5498"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   4,
+   "HRH"
+  ],
+  "result": "Senin"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   4,
+   "TGLH"
+  ],
+  "result": 16
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   4,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   4,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   0.0,
+   7.0,
+   2,
+   4,
+   "THNH"
+  ],
+  "result": -5498
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   1721423.5,
+   7.0,
+   ""
+  ],
+  "result": "Sabtu, 1 Januari 1"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   1721423.5,
+   7.0,
+   "TGLM"
+  ],
+  "result": "1"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   1721423.5,
+   7.0,
+   "BLNM"
+  ],
+  "result": "1"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   1721423.5,
+   7.0,
+   "THNM"
+  ],
+  "result": "1"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   1721423.5,
+   7.0,
+   "NMBLNM"
+  ],
+  "result": "Januari"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   1721423.5,
+   7.0,
+   "NMHRM"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   1721423.5,
+   7.0,
+   "THNMHYNS"
+  ],
+  "result": "Sabtu, 1 Januari 1 M"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   1721423.5,
+   7.0,
+   "THNMAYNS"
+  ],
+  "result": "Sabtu, 1 Januari +1"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   1721423.5,
+   7.0,
+   "JAMDES"
+  ],
+  "result": "7.000000001862645"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   1721423.5,
+   7.0,
+   "FRACDAY"
+  ],
+  "result": "0.2916666667442769"
+ },
+ {
+  "fn": "deltaT",
+  "args": [
+   1721423.5
+  ],
+  "result": 10523.663117765316
+ },
+ {
+  "fn": "deltaT2",
+  "args": [
+   1721423.5
+  ],
+  "result": 10573.0368881391
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   1,
+   ""
+  ],
+  "result": "Sabtu, 17 Jumadal Ula -640"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   1,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   1,
+   "TGLH"
+  ],
+  "result": 17
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   1,
+   "BLNH"
+  ],
+  "result": 5
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   1,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Ula"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   1,
+   "THNH"
+  ],
+  "result": -640
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   2,
+   ""
+  ],
+  "result": "Sabtu, 17 Jumadal Ula -640"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   2,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   2,
+   "TGLH"
+  ],
+  "result": 17
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   2,
+   "BLNH"
+  ],
+  "result": 5
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   2,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Ula"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   2,
+   "THNH"
+  ],
+  "result": -640
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   3,
+   ""
+  ],
+  "result": "Sabtu, 17 Jumadal Ula -640"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   3,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   3,
+   "TGLH"
+  ],
+  "result": 17
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   3,
+   "BLNH"
+  ],
+  "result": 5
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   3,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Ula"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   3,
+   "THNH"
+  ],
+  "result": -640
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   4,
+   ""
+  ],
+  "result": "Sabtu, 17 Jumadal Ula -640"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   4,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   4,
+   "TGLH"
+  ],
+  "result": 17
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   4,
+   "BLNH"
+  ],
+  "result": 5
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   4,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Ula"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   1,
+   4,
+   "THNH"
+  ],
+  "result": -640
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   1,
+   ""
+  ],
+  "result": "Sabtu, 16 Jumadal Ula -640"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   1,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   1,
+   "TGLH"
+  ],
+  "result": 16
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   1,
+   "BLNH"
+  ],
+  "result": 5
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   1,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Ula"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   1,
+   "THNH"
+  ],
+  "result": -640
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   2,
+   ""
+  ],
+  "result": "Sabtu, 16 Jumadal Ula -640"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   2,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   2,
+   "TGLH"
+  ],
+  "result": 16
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   2,
+   "BLNH"
+  ],
+  "result": 5
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   2,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Ula"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   2,
+   "THNH"
+  ],
+  "result": -640
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   3,
+   ""
+  ],
+  "result": "Sabtu, 16 Jumadal Ula -640"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   3,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   3,
+   "TGLH"
+  ],
+  "result": 16
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   3,
+   "BLNH"
+  ],
+  "result": 5
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   3,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Ula"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   3,
+   "THNH"
+  ],
+  "result": -640
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   4,
+   ""
+  ],
+  "result": "Sabtu, 16 Jumadal Ula -640"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   4,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   4,
+   "TGLH"
+  ],
+  "result": 16
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   4,
+   "BLNH"
+  ],
+  "result": 5
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   4,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Ula"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   1721423.5,
+   7.0,
+   2,
+   4,
+   "THNH"
+  ],
+  "result": -640
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2299160.5,
+   7.0,
+   ""
+  ],
+  "result": "Jum'at, 15 Oktober 1582"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2299160.5,
+   7.0,
+   "TGLM"
+  ],
+  "result": "15"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2299160.5,
+   7.0,
+   "BLNM"
+  ],
+  "result": "10"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2299160.5,
+   7.0,
+   "THNM"
+  ],
+  "result": "1582"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2299160.5,
+   7.0,
+   "NMBLNM"
+  ],
+  "result": "Oktober"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2299160.5,
+   7.0,
+   "NMHRM"
+  ],
+  "result": "Jum'at"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2299160.5,
+   7.0,
+   "THNMHYNS"
+  ],
+  "result": "Jum'at, 15 Oktober 1582 M"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2299160.5,
+   7.0,
+   "THNMAYNS"
+  ],
+  "result": "Jum'at, 15 Oktober +1582"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2299160.5,
+   7.0,
+   "JAMDES"
+  ],
+  "result": "6.99999999627471"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2299160.5,
+   7.0,
+   "FRACDAY"
+  ],
+  "result": "0.29166666651144624"
+ },
+ {
+  "fn": "deltaT",
+  "args": [
+   2299160.5
+  ],
+  "result": 127.32034462695353
+ },
+ {
+  "fn": "deltaT2",
+  "args": [
+   2299160.5
+  ],
+  "result": 129.11193153623825
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   1,
+   ""
+  ],
+  "result": "Jumat, 18 Ramadhan 990"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   1,
+   "HRH"
+  ],
+  "result": "Jumat"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   1,
+   "TGLH"
+  ],
+  "result": 18
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   1,
+   "BLNH"
+  ],
+  "result": 9
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   1,
+   "NMBLNH"
+  ],
+  "result": "Ramadhan"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   1,
+   "THNH"
+  ],
+  "result": 990
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   2,
+   ""
+  ],
+  "result": "Jumat, 18 Ramadhan 990"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   2,
+   "HRH"
+  ],
+  "result": "Jumat"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   2,
+   "TGLH"
+  ],
+  "result": 18
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   2,
+   "BLNH"
+  ],
+  "result": 9
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   2,
+   "NMBLNH"
+  ],
+  "result": "Ramadhan"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   2,
+   "THNH"
+  ],
+  "result": 990
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   3,
+   ""
+  ],
+  "result": "Jumat, 18 Ramadhan 990"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   3,
+   "HRH"
+  ],
+  "result": "Jumat"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   3,
+   "TGLH"
+  ],
+  "result": 18
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   3,
+   "BLNH"
+  ],
+  "result": 9
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   3,
+   "NMBLNH"
+  ],
+  "result": "Ramadhan"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   3,
+   "THNH"
+  ],
+  "result": 990
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   4,
+   ""
+  ],
+  "result": "Jumat, 19 Ramadhan 990"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   4,
+   "HRH"
+  ],
+  "result": "Jumat"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   4,
+   "TGLH"
+  ],
+  "result": 19
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   4,
+   "BLNH"
+  ],
+  "result": 9
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   4,
+   "NMBLNH"
+  ],
+  "result": "Ramadhan"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   1,
+   4,
+   "THNH"
+  ],
+  "result": 990
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   1,
+   ""
+  ],
+  "result": "Jumat, 17 Ramadhan 990"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   1,
+   "HRH"
+  ],
+  "result": "Jumat"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   1,
+   "TGLH"
+  ],
+  "result": 17
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   1,
+   "BLNH"
+  ],
+  "result": 9
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   1,
+   "NMBLNH"
+  ],
+  "result": "Ramadhan"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   1,
+   "THNH"
+  ],
+  "result": 990
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   2,
+   ""
+  ],
+  "result": "Jumat, 17 Ramadhan 990"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   2,
+   "HRH"
+  ],
+  "result": "Jumat"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   2,
+   "TGLH"
+  ],
+  "result": 17
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   2,
+   "BLNH"
+  ],
+  "result": 9
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   2,
+   "NMBLNH"
+  ],
+  "result": "Ramadhan"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   2,
+   "THNH"
+  ],
+  "result": 990
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   3,
+   ""
+  ],
+  "result": "Jumat, 17 Ramadhan 990"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   3,
+   "HRH"
+  ],
+  "result": "Jumat"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   3,
+   "TGLH"
+  ],
+  "result": 17
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   3,
+   "BLNH"
+  ],
+  "result": 9
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   3,
+   "NMBLNH"
+  ],
+  "result": "Ramadhan"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   3,
+   "THNH"
+  ],
+  "result": 990
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   4,
+   ""
+  ],
+  "result": "Jumat, 18 Ramadhan 990"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   4,
+   "HRH"
+  ],
+  "result": "Jumat"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   4,
+   "TGLH"
+  ],
+  "result": 18
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   4,
+   "BLNH"
+  ],
+  "result": 9
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   4,
+   "NMBLNH"
+  ],
+  "result": "Ramadhan"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2299160.5,
+   7.0,
+   2,
+   4,
+   "THNH"
+  ],
+  "result": 990
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2415020.0,
+   7.0,
+   ""
+  ],
+  "result": "Ahad, 31 Desember 1899"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2415020.0,
+   7.0,
+   "TGLM"
+  ],
+  "result": "31"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2415020.0,
+   7.0,
+   "BLNM"
+  ],
+  "result": "12"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2415020.0,
+   7.0,
+   "THNM"
+  ],
+  "result": "1899"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2415020.0,
+   7.0,
+   "NMBLNM"
+  ],
+  "result": "Desember"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2415020.0,
+   7.0,
+   "NMHRM"
+  ],
+  "result": "Ahad"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2415020.0,
+   7.0,
+   "THNMHYNS"
+  ],
+  "result": "Ahad, 31 Desember 1899 M"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2415020.0,
+   7.0,
+   "THNMAYNS"
+  ],
+  "result": "Ahad, 31 Desember +1899"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2415020.0,
+   7.0,
+   "JAMDES"
+  ],
+  "result": "18.99999999627471"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2415020.0,
+   7.0,
+   "FRACDAY"
+  ],
+  "result": "0.7916666665114462"
+ },
+ {
+  "fn": "deltaT",
+  "args": [
+   2415020.0
+  ],
+  "result": 3929.0686990490944
+ },
+ {
+  "fn": "deltaT2",
+  "args": [
+   2415020.0
+  ],
+  "result": 3929.1078776432123
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   1,
+   ""
+  ],
+  "result": "Ahad, 28 Syaban 1317"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   1,
+   "HRH"
+  ],
+  "result": "Ahad"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   1,
+   "TGLH"
+  ],
+  "result": 28
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   1,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   1,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   1,
+   "THNH"
+  ],
+  "result": 1317
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   2,
+   ""
+  ],
+  "result": "Ahad, 28 Syaban 1317"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   2,
+   "HRH"
+  ],
+  "result": "Ahad"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   2,
+   "TGLH"
+  ],
+  "result": 28
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   2,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   2,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   2,
+   "THNH"
+  ],
+  "result": 1317
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   3,
+   ""
+  ],
+  "result": "Ahad, 29 Syaban 1317"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   3,
+   "HRH"
+  ],
+  "result": "Ahad"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   3,
+   "TGLH"
+  ],
+  "result": 29
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   3,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   3,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   3,
+   "THNH"
+  ],
+  "result": 1317
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   4,
+   ""
+  ],
+  "result": "Ahad, 29 Syaban 1317"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   4,
+   "HRH"
+  ],
+  "result": "Ahad"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   4,
+   "TGLH"
+  ],
+  "result": 29
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   4,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   4,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   1,
+   4,
+   "THNH"
+  ],
+  "result": 1317
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   1,
+   ""
+  ],
+  "result": "Ahad, 27 Syaban 1317"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   1,
+   "HRH"
+  ],
+  "result": "Ahad"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   1,
+   "TGLH"
+  ],
+  "result": 27
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   1,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   1,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   1,
+   "THNH"
+  ],
+  "result": 1317
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   2,
+   ""
+  ],
+  "result": "Ahad, 27 Syaban 1317"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   2,
+   "HRH"
+  ],
+  "result": "Ahad"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   2,
+   "TGLH"
+  ],
+  "result": 27
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   2,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   2,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   2,
+   "THNH"
+  ],
+  "result": 1317
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   3,
+   ""
+  ],
+  "result": "Ahad, 28 Syaban 1317"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   3,
+   "HRH"
+  ],
+  "result": "Ahad"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   3,
+   "TGLH"
+  ],
+  "result": 28
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   3,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   3,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   3,
+   "THNH"
+  ],
+  "result": 1317
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   4,
+   ""
+  ],
+  "result": "Ahad, 28 Syaban 1317"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   4,
+   "HRH"
+  ],
+  "result": "Ahad"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   4,
+   "TGLH"
+  ],
+  "result": 28
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   4,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   4,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2415020.0,
+   7.0,
+   2,
+   4,
+   "THNH"
+  ],
+  "result": 1317
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2451545.0,
+   7.0,
+   ""
+  ],
+  "result": "Sabtu, 1 Januari 2000"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2451545.0,
+   7.0,
+   "TGLM"
+  ],
+  "result": "1"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2451545.0,
+   7.0,
+   "BLNM"
+  ],
+  "result": "1"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2451545.0,
+   7.0,
+   "THNM"
+  ],
+  "result": "2000"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2451545.0,
+   7.0,
+   "NMBLNM"
+  ],
+  "result": "Januari"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2451545.0,
+   7.0,
+   "NMHRM"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2451545.0,
+   7.0,
+   "THNMHYNS"
+  ],
+  "result": "Sabtu, 1 Januari 2000 M"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2451545.0,
+   7.0,
+   "THNMAYNS"
+  ],
+  "result": "Sabtu, 1 Januari +2000"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2451545.0,
+   7.0,
+   "JAMDES"
+  ],
+  "result": "18.99999999627471"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2451545.0,
+   7.0,
+   "FRACDAY"
+  ],
+  "result": "0.7916666665114462"
+ },
+ {
+  "fn": "deltaT",
+  "args": [
+   2451545.0
+  ],
+  "result": 63.87383281095924
+ },
+ {
+  "fn": "deltaT2",
+  "args": [
+   2451545.0
+  ],
+  "result": 63.87383281095924
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   1,
+   ""
+  ],
+  "result": "Sabtu, 25 Ramadhan 1420"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   1,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   1,
+   "TGLH"
+  ],
+  "result": 25
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   1,
+   "BLNH"
+  ],
+  "result": 9
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   1,
+   "NMBLNH"
+  ],
+  "result": "Ramadhan"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   1,
+   "THNH"
+  ],
+  "result": 1420
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   2,
+   ""
+  ],
+  "result": "Sabtu, 25 Ramadhan 1420"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   2,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   2,
+   "TGLH"
+  ],
+  "result": 25
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   2,
+   "BLNH"
+  ],
+  "result": 9
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   2,
+   "NMBLNH"
+  ],
+  "result": "Ramadhan"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   2,
+   "THNH"
+  ],
+  "result": 1420
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   3,
+   ""
+  ],
+  "result": "Sabtu, 25 Ramadhan 1420"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   3,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   3,
+   "TGLH"
+  ],
+  "result": 25
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   3,
+   "BLNH"
+  ],
+  "result": 9
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   3,
+   "NMBLNH"
+  ],
+  "result": "Ramadhan"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   3,
+   "THNH"
+  ],
+  "result": 1420
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   4,
+   ""
+  ],
+  "result": "Sabtu, 25 Ramadhan 1420"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   4,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   4,
+   "TGLH"
+  ],
+  "result": 25
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   4,
+   "BLNH"
+  ],
+  "result": 9
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   4,
+   "NMBLNH"
+  ],
+  "result": "Ramadhan"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   1,
+   4,
+   "THNH"
+  ],
+  "result": 1420
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   1,
+   ""
+  ],
+  "result": "Sabtu, 24 Ramadhan 1420"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   1,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   1,
+   "TGLH"
+  ],
+  "result": 24
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   1,
+   "BLNH"
+  ],
+  "result": 9
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   1,
+   "NMBLNH"
+  ],
+  "result": "Ramadhan"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   1,
+   "THNH"
+  ],
+  "result": 1420
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   2,
+   ""
+  ],
+  "result": "Sabtu, 24 Ramadhan 1420"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   2,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   2,
+   "TGLH"
+  ],
+  "result": 24
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   2,
+   "BLNH"
+  ],
+  "result": 9
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   2,
+   "NMBLNH"
+  ],
+  "result": "Ramadhan"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   2,
+   "THNH"
+  ],
+  "result": 1420
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   3,
+   ""
+  ],
+  "result": "Sabtu, 24 Ramadhan 1420"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   3,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   3,
+   "TGLH"
+  ],
+  "result": 24
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   3,
+   "BLNH"
+  ],
+  "result": 9
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   3,
+   "NMBLNH"
+  ],
+  "result": "Ramadhan"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   3,
+   "THNH"
+  ],
+  "result": 1420
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   4,
+   ""
+  ],
+  "result": "Sabtu, 24 Ramadhan 1420"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   4,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   4,
+   "TGLH"
+  ],
+  "result": 24
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   4,
+   "BLNH"
+  ],
+  "result": 9
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   4,
+   "NMBLNH"
+  ],
+  "result": "Ramadhan"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2451545.0,
+   7.0,
+   2,
+   4,
+   "THNH"
+  ],
+  "result": 1420
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2460000.25,
+   7.0,
+   ""
+  ],
+  "result": "Sabtu, 25 Februari 2023"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2460000.25,
+   7.0,
+   "TGLM"
+  ],
+  "result": "25"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2460000.25,
+   7.0,
+   "BLNM"
+  ],
+  "result": "2"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2460000.25,
+   7.0,
+   "THNM"
+  ],
+  "result": "2023"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2460000.25,
+   7.0,
+   "NMBLNM"
+  ],
+  "result": "Februari"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2460000.25,
+   7.0,
+   "NMHRM"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2460000.25,
+   7.0,
+   "THNMHYNS"
+  ],
+  "result": "Sabtu, 25 Februari 2023 M"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2460000.25,
+   7.0,
+   "THNMAYNS"
+  ],
+  "result": "Sabtu, 25 Februari +2023"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2460000.25,
+   7.0,
+   "JAMDES"
+  ],
+  "result": "0.9999999962747097"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2460000.25,
+   7.0,
+   "FRACDAY"
+  ],
+  "result": "0.04166666651144624"
+ },
+ {
+  "fn": "deltaT",
+  "args": [
+   2460000.25
+  ],
+  "result": 70.783990003125
+ },
+ {
+  "fn": "deltaT2",
+  "args": [
+   2460000.25
+  ],
+  "result": 70.8440076171875
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   1,
+   ""
+  ],
+  "result": "Sabtu, 5 Syaban 1444"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   1,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   1,
+   "TGLH"
+  ],
+  "result": 5
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   1,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   1,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   1,
+   "THNH"
+  ],
+  "result": 1444
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   2,
+   ""
+  ],
+  "result": "Sabtu, 5 Syaban 1444"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   2,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   2,
+   "TGLH"
+  ],
+  "result": 5
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   2,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   2,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   2,
+   "THNH"
+  ],
+  "result": 1444
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   3,
+   ""
+  ],
+  "result": "Sabtu, 5 Syaban 1444"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   3,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   3,
+   "TGLH"
+  ],
+  "result": 5
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   3,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   3,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   3,
+   "THNH"
+  ],
+  "result": 1444
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   4,
+   ""
+  ],
+  "result": "Sabtu, 5 Syaban 1444"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   4,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   4,
+   "TGLH"
+  ],
+  "result": 5
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   4,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   4,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   1,
+   4,
+   "THNH"
+  ],
+  "result": 1444
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   1,
+   ""
+  ],
+  "result": "Sabtu, 4 Syaban 1444"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   1,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   1,
+   "TGLH"
+  ],
+  "result": 4
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   1,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   1,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   1,
+   "THNH"
+  ],
+  "result": 1444
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   2,
+   ""
+  ],
+  "result": "Sabtu, 4 Syaban 1444"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   2,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   2,
+   "TGLH"
+  ],
+  "result": 4
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   2,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   2,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   2,
+   "THNH"
+  ],
+  "result": 1444
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   3,
+   ""
+  ],
+  "result": "Sabtu, 4 Syaban 1444"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   3,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   3,
+   "TGLH"
+  ],
+  "result": 4
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   3,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   3,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   3,
+   "THNH"
+  ],
+  "result": 1444
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   4,
+   ""
+  ],
+  "result": "Sabtu, 4 Syaban 1444"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   4,
+   "HRH"
+  ],
+  "result": "Sabtu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   4,
+   "TGLH"
+  ],
+  "result": 4
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   4,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   4,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2460000.25,
+   7.0,
+   2,
+   4,
+   "THNH"
+  ],
+  "result": 1444
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2461376.7,
+   7.0,
+   ""
+  ],
+  "result": "Rabu, 2 Desember 2026"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2461376.7,
+   7.0,
+   "TGLM"
+  ],
+  "result": "2"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2461376.7,
+   7.0,
+   "BLNM"
+  ],
+  "result": "12"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2461376.7,
+   7.0,
+   "THNM"
+  ],
+  "result": "2026"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2461376.7,
+   7.0,
+   "NMBLNM"
+  ],
+  "result": "Desember"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2461376.7,
+   7.0,
+   "NMHRM"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2461376.7,
+   7.0,
+   "THNMHYNS"
+  ],
+  "result": "Rabu, 2 Desember 2026 M"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2461376.7,
+   7.0,
+   "THNMAYNS"
+  ],
+  "result": "Rabu, 2 Desember +2026"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2461376.7,
+   7.0,
+   "JAMDES"
+  ],
+  "result": "11.800000000745058"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2461376.7,
+   7.0,
+   "FRACDAY"
+  ],
+  "result": "0.49166666669771075"
+ },
+ {
+  "fn": "deltaT",
+  "args": [
+   2461376.7
+  ],
+  "result": 72.4803539834583
+ },
+ {
+  "fn": "deltaT2",
+  "args": [
+   2461376.7
+  ],
+  "result": 72.54731590190968
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   1,
+   ""
+  ],
+  "result": "Rabu, 22 Jumadal Akhirah 1448"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   1,
+   "HRH"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   1,
+   "TGLH"
+  ],
+  "result": 22
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   1,
+   "BLNH"
+  ],
+  "result": 6
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   1,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Akhirah"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   1,
+   "THNH"
+  ],
+  "result": 1448
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   2,
+   ""
+  ],
+  "result": "Rabu, 22 Jumadal Akhirah 1448"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   2,
+   "HRH"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   2,
+   "TGLH"
+  ],
+  "result": 22
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   2,
+   "BLNH"
+  ],
+  "result": 6
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   2,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Akhirah"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   2,
+   "THNH"
+  ],
+  "result": 1448
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   3,
+   ""
+  ],
+  "result": "Rabu, 23 Jumadal Akhirah 1448"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   3,
+   "HRH"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   3,
+   "TGLH"
+  ],
+  "result": 23
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   3,
+   "BLNH"
+  ],
+  "result": 6
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   3,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Akhirah"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   3,
+   "THNH"
+  ],
+  "result": 1448
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   4,
+   ""
+  ],
+  "result": "Rabu, 23 Jumadal Akhirah 1448"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   4,
+   "HRH"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   4,
+   "TGLH"
+  ],
+  "result": 23
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   4,
+   "BLNH"
+  ],
+  "result": 6
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   4,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Akhirah"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   1,
+   4,
+   "THNH"
+  ],
+  "result": 1448
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   1,
+   ""
+  ],
+  "result": "Rabu, 21 Jumadal Akhirah 1448"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   1,
+   "HRH"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   1,
+   "TGLH"
+  ],
+  "result": 21
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   1,
+   "BLNH"
+  ],
+  "result": 6
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   1,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Akhirah"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   1,
+   "THNH"
+  ],
+  "result": 1448
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   2,
+   ""
+  ],
+  "result": "Rabu, 21 Jumadal Akhirah 1448"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   2,
+   "HRH"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   2,
+   "TGLH"
+  ],
+  "result": 21
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   2,
+   "BLNH"
+  ],
+  "result": 6
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   2,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Akhirah"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   2,
+   "THNH"
+  ],
+  "result": 1448
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   3,
+   ""
+  ],
+  "result": "Rabu, 22 Jumadal Akhirah 1448"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   3,
+   "HRH"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   3,
+   "TGLH"
+  ],
+  "result": 22
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   3,
+   "BLNH"
+  ],
+  "result": 6
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   3,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Akhirah"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   3,
+   "THNH"
+  ],
+  "result": 1448
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   4,
+   ""
+  ],
+  "result": "Rabu, 22 Jumadal Akhirah 1448"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   4,
+   "HRH"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   4,
+   "TGLH"
+  ],
+  "result": 22
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   4,
+   "BLNH"
+  ],
+  "result": 6
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   4,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Akhirah"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2461376.7,
+   7.0,
+   2,
+   4,
+   "THNH"
+  ],
+  "result": 1448
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2488069.5,
+   7.0,
+   ""
+  ],
+  "result": "Jum'at, 1 Januari 2100"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2488069.5,
+   7.0,
+   "TGLM"
+  ],
+  "result": "1"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2488069.5,
+   7.0,
+   "BLNM"
+  ],
+  "result": "1"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2488069.5,
+   7.0,
+   "THNM"
+  ],
+  "result": "2100"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2488069.5,
+   7.0,
+   "NMBLNM"
+  ],
+  "result": "Januari"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2488069.5,
+   7.0,
+   "NMHRM"
+  ],
+  "result": "Jum'at"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2488069.5,
+   7.0,
+   "THNMHYNS"
+  ],
+  "result": "Jum'at, 1 Januari 2100 M"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2488069.5,
+   7.0,
+   "THNMAYNS"
+  ],
+  "result": "Jum'at, 1 Januari +2100"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2488069.5,
+   7.0,
+   "JAMDES"
+  ],
+  "result": "6.99999999627471"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2488069.5,
+   7.0,
+   "FRACDAY"
+  ],
+  "result": "0.29166666651144624"
+ },
+ {
+  "fn": "deltaT",
+  "args": [
+   2488069.5
+  ],
+  "result": 127.09679010945817
+ },
+ {
+  "fn": "deltaT2",
+  "args": [
+   2488069.5
+  ],
+  "result": 127.36884169357623
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   1,
+   ""
+  ],
+  "result": "Jumat, 20 Syawal 1523"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   1,
+   "HRH"
+  ],
+  "result": "Jumat"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   1,
+   "TGLH"
+  ],
+  "result": 20
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   1,
+   "BLNH"
+  ],
+  "result": 10
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   1,
+   "NMBLNH"
+  ],
+  "result": "Syawal"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   1,
+   "THNH"
+  ],
+  "result": 1523
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   2,
+   ""
+  ],
+  "result": "Jumat, 20 Syawal 1523"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   2,
+   "HRH"
+  ],
+  "result": "Jumat"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   2,
+   "TGLH"
+  ],
+  "result": 20
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   2,
+   "BLNH"
+  ],
+  "result": 10
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   2,
+   "NMBLNH"
+  ],
+  "result": "Syawal"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   2,
+   "THNH"
+  ],
+  "result": 1523
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   3,
+   ""
+  ],
+  "result": "Jumat, 20 Syawal 1523"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   3,
+   "HRH"
+  ],
+  "result": "Jumat"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   3,
+   "TGLH"
+  ],
+  "result": 20
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   3,
+   "BLNH"
+  ],
+  "result": 10
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   3,
+   "NMBLNH"
+  ],
+  "result": "Syawal"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   3,
+   "THNH"
+  ],
+  "result": 1523
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   4,
+   ""
+  ],
+  "result": "Jumat, 20 Syawal 1523"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   4,
+   "HRH"
+  ],
+  "result": "Jumat"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   4,
+   "TGLH"
+  ],
+  "result": 20
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   4,
+   "BLNH"
+  ],
+  "result": 10
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   4,
+   "NMBLNH"
+  ],
+  "result": "Syawal"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   1,
+   4,
+   "THNH"
+  ],
+  "result": 1523
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   1,
+   ""
+  ],
+  "result": "Jumat, 19 Syawal 1523"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   1,
+   "HRH"
+  ],
+  "result": "Jumat"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   1,
+   "TGLH"
+  ],
+  "result": 19
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   1,
+   "BLNH"
+  ],
+  "result": 10
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   1,
+   "NMBLNH"
+  ],
+  "result": "Syawal"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   1,
+   "THNH"
+  ],
+  "result": 1523
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   2,
+   ""
+  ],
+  "result": "Jumat, 19 Syawal 1523"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   2,
+   "HRH"
+  ],
+  "result": "Jumat"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   2,
+   "TGLH"
+  ],
+  "result": 19
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   2,
+   "BLNH"
+  ],
+  "result": 10
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   2,
+   "NMBLNH"
+  ],
+  "result": "Syawal"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   2,
+   "THNH"
+  ],
+  "result": 1523
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   3,
+   ""
+  ],
+  "result": "Jumat, 19 Syawal 1523"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   3,
+   "HRH"
+  ],
+  "result": "Jumat"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   3,
+   "TGLH"
+  ],
+  "result": 19
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   3,
+   "BLNH"
+  ],
+  "result": 10
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   3,
+   "NMBLNH"
+  ],
+  "result": "Syawal"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   3,
+   "THNH"
+  ],
+  "result": 1523
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   4,
+   ""
+  ],
+  "result": "Jumat, 19 Syawal 1523"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   4,
+   "HRH"
+  ],
+  "result": "Jumat"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   4,
+   "TGLH"
+  ],
+  "result": 19
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   4,
+   "BLNH"
+  ],
+  "result": 10
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   4,
+   "NMBLNH"
+  ],
+  "result": "Syawal"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2488069.5,
+   7.0,
+   2,
+   4,
+   "THNH"
+  ],
+  "result": 1523
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2817151.5,
+   7.0,
+   ""
+  ],
+  "result": "Rabu, 31 Desember 3000"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2817151.5,
+   7.0,
+   "TGLM"
+  ],
+  "result": "31"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2817151.5,
+   7.0,
+   "BLNM"
+  ],
+  "result": "12"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2817151.5,
+   7.0,
+   "THNM"
+  ],
+  "result": "3000"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2817151.5,
+   7.0,
+   "NMBLNM"
+  ],
+  "result": "Desember"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2817151.5,
+   7.0,
+   "NMHRM"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2817151.5,
+   7.0,
+   "THNMHYNS"
+  ],
+  "result": "Rabu, 31 Desember 3000 M"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2817151.5,
+   7.0,
+   "THNMAYNS"
+  ],
+  "result": "Rabu, 31 Desember +3000"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2817151.5,
+   7.0,
+   "JAMDES"
+  ],
+  "result": "6.99999999627471"
+ },
+ {
+  "fn": "jdkm",
+  "args": [
+   2817151.5,
+   7.0,
+   "FRACDAY"
+  ],
+  "result": "0.29166666651144624"
+ },
+ {
+  "fn": "deltaT",
+  "args": [
+   2817151.5
+  ],
+  "result": -14.147980895118058
+ },
+ {
+  "fn": "deltaT2",
+  "args": [
+   2817151.5
+  ],
+  "result": 0.0
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   1,
+   ""
+  ],
+  "result": "Rabu, 13 Jumadal Akhirah 2452"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   1,
+   "HRH"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   1,
+   "TGLH"
+  ],
+  "result": 13
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   1,
+   "BLNH"
+  ],
+  "result": 6
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   1,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Akhirah"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   1,
+   "THNH"
+  ],
+  "result": 2452
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   2,
+   ""
+  ],
+  "result": "Rabu, 13 Jumadal Akhirah 2452"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   2,
+   "HRH"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   2,
+   "TGLH"
+  ],
+  "result": 13
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   2,
+   "BLNH"
+  ],
+  "result": 6
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   2,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Akhirah"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   2,
+   "THNH"
+  ],
+  "result": 2452
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   3,
+   ""
+  ],
+  "result": "Rabu, 13 Jumadal Akhirah 2452"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   3,
+   "HRH"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   3,
+   "TGLH"
+  ],
+  "result": 13
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   3,
+   "BLNH"
+  ],
+  "result": 6
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   3,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Akhirah"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   3,
+   "THNH"
+  ],
+  "result": 2452
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   4,
+   ""
+  ],
+  "result": "Rabu, 13 Jumadal Akhirah 2452"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   4,
+   "HRH"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   4,
+   "TGLH"
+  ],
+  "result": 13
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   4,
+   "BLNH"
+  ],
+  "result": 6
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   4,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Akhirah"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   1,
+   4,
+   "THNH"
+  ],
+  "result": 2452
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   1,
+   ""
+  ],
+  "result": "Rabu, 12 Jumadal Akhirah 2452"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   1,
+   "HRH"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   1,
+   "TGLH"
+  ],
+  "result": 12
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   1,
+   "BLNH"
+  ],
+  "result": 6
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   1,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Akhirah"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   1,
+   "THNH"
+  ],
+  "result": 2452
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   2,
+   ""
+  ],
+  "result": "Rabu, 12 Jumadal Akhirah 2452"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   2,
+   "HRH"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   2,
+   "TGLH"
+  ],
+  "result": 12
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   2,
+   "BLNH"
+  ],
+  "result": 6
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   2,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Akhirah"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   2,
+   "THNH"
+  ],
+  "result": 2452
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   3,
+   ""
+  ],
+  "result": "Rabu, 12 Jumadal Akhirah 2452"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   3,
+   "HRH"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   3,
+   "TGLH"
+  ],
+  "result": 12
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   3,
+   "BLNH"
+  ],
+  "result": 6
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   3,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Akhirah"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   3,
+   "THNH"
+  ],
+  "result": 2452
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   4,
+   ""
+  ],
+  "result": "Rabu, 12 Jumadal Akhirah 2452"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   4,
+   "HRH"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   4,
+   "TGLH"
+  ],
+  "result": 12
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   4,
+   "BLNH"
+  ],
+  "result": 6
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   4,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Akhirah"
+ },
+ {
+  "fn": "jdkh",
+  "args": [
+   2817151.5,
+   7.0,
+   2,
+   4,
+   "THNH"
+  ],
+  "result": 2452
+ },
+ {
+  "fn": "khcjdn",
+  "args": [
+   1,
+   1,
+   1,
+   2,
+   1
+  ],
+  "result": 1948440
+ },
+ {
+  "fn": "khcjdn",
+  "args": [
+   1,
+   1,
+   1,
+   2,
+   2
+  ],
+  "result": 1948440
+ },
+ {
+  "fn": "khcjdn",
+  "args": [
+   1,
+   1,
+   1,
+   2,
+   3
+  ],
+  "result": 1948440
+ },
+ {
+  "fn": "khcjdn",
+  "args": [
+   1,
+   1,
+   1,
+   2,
+   4
+  ],
+  "result": 1948440
+ },
+ {
+  "fn": "khcjdn",
+  "args": [
+   1,
+   9,
+   1447,
+   2,
+   1
+  ],
+  "result": 2461090
+ },
+ {
+  "fn": "khcjdn",
+  "args": [
+   1,
+   9,
+   1447,
+   2,
+   2
+  ],
+  "result": 2461090
+ },
+ {
+  "fn": "khcjdn",
+  "args": [
+   1,
+   9,
+   1447,
+   2,
+   3
+  ],
+  "result": 2461090
+ },
+ {
+  "fn": "khcjdn",
+  "args": [
+   1,
+   9,
+   1447,
+   2,
+   4
+  ],
+  "result": 2461090
+ },
+ {
+  "fn": "khcjdn",
+  "args": [
+   29,
+   12,
+   1450,
+   2,
+   1
+  ],
+  "result": 2462270
+ },
+ {
+  "fn": "khcjdn",
+  "args": [
+   29,
+   12,
+   1450,
+   2,
+   2
+  ],
+  "result": 2462270
+ },
+ {
+  "fn": "khcjdn",
+  "args": [
+   29,
+   12,
+   1450,
+   2,
+   3
+  ],
+  "result": 2462270
+ },
+ {
+  "fn": "khcjdn",
+  "args": [
+   29,
+   12,
+   1450,
+   2,
+   4
+  ],
+  "result": 2462270
+ },
+ {
+  "fn": "khcjdn",
+  "args": [
+   10,
+   3,
+   1500,
+   2,
+   1
+  ],
+  "result": 2479704
+ },
+ {
+  "fn": "khcjdn",
+  "args": [
+   10,
+   3,
+   1500,
+   2,
+   2
+  ],
+  "result": 2479704
+ },
+ {
+  "fn": "khcjdn",
+  "args": [
+   10,
+   3,
+   1500,
+   2,
+   3
+  ],
+  "result": 2479704
+ },
+ {
+  "fn": "khcjdn",
+  "args": [
+   10,
+   3,
+   1500,
+   2,
+   4
+  ],
+  "result": 2479703
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   1948440,
+   " "
+  ],
+  "result": "Jumat, 1, Al-Muharram, 1"
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   1948440,
+   "TGLH"
+  ],
+  "result": 1
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   1948440,
+   "BLNH"
+  ],
+  "result": 1
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   1948440,
+   "THNH"
+  ],
+  "result": 1
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   1948440,
+   "NMBLNH"
+  ],
+  "result": "Al-Muharram"
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   1948440,
+   "NMHRH"
+  ],
+  "result": "Jumat"
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   1948440,
+   "PASARAN"
+  ],
+  "result": "Legi"
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   2460000,
+   " "
+  ],
+  "result": "Jumat, 3, Syaban, 1444"
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   2460000,
+   "TGLH"
+  ],
+  "result": 3
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   2460000,
+   "BLNH"
+  ],
+  "result": 8
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   2460000,
+   "THNH"
+  ],
+  "result": 1444
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   2460000,
+   "NMBLNH"
+  ],
+  "result": "Syaban"
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   2460000,
+   "NMHRH"
+  ],
+  "result": "Jumat"
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   2460000,
+   "PASARAN"
+  ],
+  "result": "Legi"
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   2461377,
+   " "
+  ],
+  "result": "Rabu, 21, Jumadal Akhirah, 1448"
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   2461377,
+   "TGLH"
+  ],
+  "result": 21
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   2461377,
+   "BLNH"
+  ],
+  "result": 6
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   2461377,
+   "THNH"
+  ],
+  "result": 1448
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   2461377,
+   "NMBLNH"
+  ],
+  "result": "Jumadal Akhirah"
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   2461377,
+   "NMHRH"
+  ],
+  "result": "Rabu"
+ },
+ {
+  "fn": "cjdnkh",
+  "args": [
+   2461377,
+   "PASARAN"
+  ],
+  "result": "Pon"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   0.0,
+   "HH:MM:SS",
+   2,
+   "+-"
+  ],
+  "result": "00:00:00.00"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   0.0,
+   "HHMMSS",
+   2,
+   "+-"
+  ],
+  "result": "00h 00m 00.00s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   0.0,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "00m 00.00s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   0.0,
+   "HH:MM",
+   2,
+   "+-"
+  ],
+  "result": "00:00"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   0.0,
+   "HH:MM",
+   0,
+   ""
+  ],
+  "result": "00:00"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   0.0,
+   "HHMM",
+   1,
+   "+-"
+  ],
+  "result": "00h 00.0m"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "",
+   2,
+   ""
+  ],
+  "result": "0° 00’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "",
+   2,
+   "+/-"
+  ],
+  "result": "+0° 00’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "",
+   2,
+   "B"
+  ],
+  "result": "0° 00’ 00.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "",
+   2,
+   "L"
+  ],
+  "result": "0° 00’ 00.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "",
+   2,
+   "LON"
+  ],
+  "result": "0° 00’ 00.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "",
+   2,
+   "LAT"
+  ],
+  "result": "0° 00’ 00.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "DDMMSS",
+   2,
+   ""
+  ],
+  "result": "00° 00’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "DDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "+00° 00’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "DDMMSS",
+   2,
+   "B"
+  ],
+  "result": "00° 00’ 00.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "DDMMSS",
+   2,
+   "L"
+  ],
+  "result": "00° 00’ 00.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "DDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "00° 00’ 00.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "DDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "00° 00’ 00.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "DDDMMSS",
+   2,
+   ""
+  ],
+  "result": "000° 00’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "DDDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "+000° 00’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "DDDMMSS",
+   2,
+   "B"
+  ],
+  "result": "000° 00’ 00.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "DDDMMSS",
+   2,
+   "L"
+  ],
+  "result": "000° 00’ 00.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "DDDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "000° 00’ 00.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "DDDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "000° 00’ 00.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "[D]",
+   2,
+   ""
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "[D]",
+   2,
+   "+/-"
+  ],
+  "result": "+0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "[D]",
+   2,
+   "B"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "[D]",
+   2,
+   "L"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "[D]",
+   2,
+   "LON"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "[D]",
+   2,
+   "LAT"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "[M]",
+   2,
+   ""
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "[M]",
+   2,
+   "+/-"
+  ],
+  "result": "+0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "[M]",
+   2,
+   "B"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "[M]",
+   2,
+   "L"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "[M]",
+   2,
+   "LON"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "[M]",
+   2,
+   "LAT"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "[S]",
+   2,
+   ""
+  ],
+  "result": "0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "[S]",
+   2,
+   "+/-"
+  ],
+  "result": "+0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "[S]",
+   2,
+   "B"
+  ],
+  "result": "0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "[S]",
+   2,
+   "L"
+  ],
+  "result": "0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "[S]",
+   2,
+   "LON"
+  ],
+  "result": "0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "[S]",
+   2,
+   "LAT"
+  ],
+  "result": "0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "D",
+   2,
+   ""
+  ],
+  "result": "0° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "D",
+   2,
+   "+/-"
+  ],
+  "result": "+0° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "D",
+   2,
+   "B"
+  ],
+  "result": "0°  BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "D",
+   2,
+   "L"
+  ],
+  "result": "0°  LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "D",
+   2,
+   "LON"
+  ],
+  "result": "0° E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "D",
+   2,
+   "LAT"
+  ],
+  "result": "0° N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "MSS",
+   2,
+   ""
+  ],
+  "result": "0’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "MSS",
+   2,
+   "+/-"
+  ],
+  "result": "+0’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "MSS",
+   2,
+   "B"
+  ],
+  "result": "0’ 00.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "MSS",
+   2,
+   "L"
+  ],
+  "result": "0’ 00.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "MSS",
+   2,
+   "LON"
+  ],
+  "result": "0’ 00.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "MSS",
+   2,
+   "LAT"
+  ],
+  "result": "0’ 00.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "DMS",
+   2,
+   ""
+  ],
+  "result": "0° 0’ 0.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "DMS",
+   2,
+   "+/-"
+  ],
+  "result": "+0° 0’ 0.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "DMS",
+   2,
+   "B"
+  ],
+  "result": "0° 0’ 0.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "DMS",
+   2,
+   "L"
+  ],
+  "result": "0° 0’ 0.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "DMS",
+   2,
+   "LON"
+  ],
+  "result": "0° 0’ 0.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "DMS",
+   2,
+   "LAT"
+  ],
+  "result": "0° 0’ 0.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "SS",
+   2,
+   ""
+  ],
+  "result": "00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "SS",
+   2,
+   "+/-"
+  ],
+  "result": "+00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "SS",
+   2,
+   "B"
+  ],
+  "result": "00.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "SS",
+   2,
+   "L"
+  ],
+  "result": "00.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "SS",
+   2,
+   "LON"
+  ],
+  "result": "00.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.0,
+   "SS",
+   2,
+   "LAT"
+  ],
+  "result": "00.00”N"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   0.0,
+   "DDMMSS",
+   2,
+   "+-"
+  ],
+  "result": "0° 0’ 0.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   0.0,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "0’ 0.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   0.0,
+   "SS",
+   2,
+   "+-"
+  ],
+  "result": "0.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   0.0,
+   "BBBT",
+   2,
+   "+-"
+  ],
+  "result": "0° 0’ 0.00” BB"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   0.0,
+   "LULS",
+   2,
+   "+-"
+  ],
+  "result": "0° 0’ 0.00” LS"
+ },
+ {
+  "fn": "roundTo",
+  "args": [
+   0.0,
+   3
+  ],
+  "result": "0.0"
+ },
+ {
+  "fn": "mod",
+  "args": [
+   0.0,
+   360.0
+  ],
+  "result": 0.0
+ },
+ {
+  "fn": "trunc",
+  "args": [
+   0.0,
+   3
+  ],
+  "result": 0.0
+ },
+ {
+  "fn": "roundUp",
+  "args": [
+   0.0,
+   2
+  ],
+  "result": 0.0
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   0.5,
+   "HH:MM:SS",
+   2,
+   "+-"
+  ],
+  "result": "+00:30:00.00"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   0.5,
+   "HHMMSS",
+   2,
+   "+-"
+  ],
+  "result": "+00h 30m 00.00s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   0.5,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "+30m 00.00s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   0.5,
+   "HH:MM",
+   2,
+   "+-"
+  ],
+  "result": "+00:30"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   0.5,
+   "HH:MM",
+   0,
+   ""
+  ],
+  "result": "00:30"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   0.5,
+   "HHMM",
+   1,
+   "+-"
+  ],
+  "result": "+00h 30.0m"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "",
+   2,
+   ""
+  ],
+  "result": "0° 30’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "",
+   2,
+   "+/-"
+  ],
+  "result": "+0° 30’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "",
+   2,
+   "B"
+  ],
+  "result": "0° 30’ 00.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "",
+   2,
+   "L"
+  ],
+  "result": "0° 30’ 00.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "",
+   2,
+   "LON"
+  ],
+  "result": "0° 30’ 00.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "",
+   2,
+   "LAT"
+  ],
+  "result": "0° 30’ 00.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "DDMMSS",
+   2,
+   ""
+  ],
+  "result": "00° 30’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "DDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "+00° 30’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "DDMMSS",
+   2,
+   "B"
+  ],
+  "result": "00° 30’ 00.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "DDMMSS",
+   2,
+   "L"
+  ],
+  "result": "00° 30’ 00.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "DDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "00° 30’ 00.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "DDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "00° 30’ 00.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "DDDMMSS",
+   2,
+   ""
+  ],
+  "result": "000° 30’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "DDDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "+000° 30’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "DDDMMSS",
+   2,
+   "B"
+  ],
+  "result": "000° 30’ 00.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "DDDMMSS",
+   2,
+   "L"
+  ],
+  "result": "000° 30’ 00.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "DDDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "000° 30’ 00.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "DDDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "000° 30’ 00.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "[D]",
+   2,
+   ""
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "[D]",
+   2,
+   "+/-"
+  ],
+  "result": "+0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "[D]",
+   2,
+   "B"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "[D]",
+   2,
+   "L"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "[D]",
+   2,
+   "LON"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "[D]",
+   2,
+   "LAT"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "[M]",
+   2,
+   ""
+  ],
+  "result": "30"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "[M]",
+   2,
+   "+/-"
+  ],
+  "result": "+30"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "[M]",
+   2,
+   "B"
+  ],
+  "result": "30"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "[M]",
+   2,
+   "L"
+  ],
+  "result": "30"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "[M]",
+   2,
+   "LON"
+  ],
+  "result": "30"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "[M]",
+   2,
+   "LAT"
+  ],
+  "result": "30"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "[S]",
+   2,
+   ""
+  ],
+  "result": "0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "[S]",
+   2,
+   "+/-"
+  ],
+  "result": "+0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "[S]",
+   2,
+   "B"
+  ],
+  "result": "0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "[S]",
+   2,
+   "L"
+  ],
+  "result": "0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "[S]",
+   2,
+   "LON"
+  ],
+  "result": "0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "[S]",
+   2,
+   "LAT"
+  ],
+  "result": "0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "D",
+   2,
+   ""
+  ],
+  "result": "0° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "D",
+   2,
+   "+/-"
+  ],
+  "result": "+0° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "D",
+   2,
+   "B"
+  ],
+  "result": "0°  BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "D",
+   2,
+   "L"
+  ],
+  "result": "0°  LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "D",
+   2,
+   "LON"
+  ],
+  "result": "0° E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "D",
+   2,
+   "LAT"
+  ],
+  "result": "0° N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "MSS",
+   2,
+   ""
+  ],
+  "result": "30’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "MSS",
+   2,
+   "+/-"
+  ],
+  "result": "+30’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "MSS",
+   2,
+   "B"
+  ],
+  "result": "30’ 00.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "MSS",
+   2,
+   "L"
+  ],
+  "result": "30’ 00.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "MSS",
+   2,
+   "LON"
+  ],
+  "result": "30’ 00.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "MSS",
+   2,
+   "LAT"
+  ],
+  "result": "30’ 00.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "DMS",
+   2,
+   ""
+  ],
+  "result": "0° 30’ 0.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "DMS",
+   2,
+   "+/-"
+  ],
+  "result": "+0° 30’ 0.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "DMS",
+   2,
+   "B"
+  ],
+  "result": "0° 30’ 0.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "DMS",
+   2,
+   "L"
+  ],
+  "result": "0° 30’ 0.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "DMS",
+   2,
+   "LON"
+  ],
+  "result": "0° 30’ 0.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "DMS",
+   2,
+   "LAT"
+  ],
+  "result": "0° 30’ 0.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "SS",
+   2,
+   ""
+  ],
+  "result": "00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "SS",
+   2,
+   "+/-"
+  ],
+  "result": "+00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "SS",
+   2,
+   "B"
+  ],
+  "result": "00.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "SS",
+   2,
+   "L"
+  ],
+  "result": "00.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "SS",
+   2,
+   "LON"
+  ],
+  "result": "00.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   0.5,
+   "SS",
+   2,
+   "LAT"
+  ],
+  "result": "00.00”N"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   0.5,
+   "DDMMSS",
+   2,
+   "+-"
+  ],
+  "result": "+0° 30’ 0.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   0.5,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "+30’ 0.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   0.5,
+   "SS",
+   2,
+   "+-"
+  ],
+  "result": "+0.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   0.5,
+   "BBBT",
+   2,
+   "+-"
+  ],
+  "result": "+0° 30’ 0.00” BT"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   0.5,
+   "LULS",
+   2,
+   "+-"
+  ],
+  "result": "+0° 30’ 0.00” LU"
+ },
+ {
+  "fn": "roundTo",
+  "args": [
+   0.5,
+   3
+  ],
+  "result": "0.5"
+ },
+ {
+  "fn": "mod",
+  "args": [
+   500.0,
+   360.0
+  ],
+  "result": 140.0
+ },
+ {
+  "fn": "trunc",
+  "args": [
+   0.5,
+   3
+  ],
+  "result": 0.5
+ },
+ {
+  "fn": "roundUp",
+  "args": [
+   0.5,
+   2
+  ],
+  "result": 0.5
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   -0.5,
+   "HH:MM:SS",
+   2,
+   "+-"
+  ],
+  "result": "-00:30:00.00"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   -0.5,
+   "HHMMSS",
+   2,
+   "+-"
+  ],
+  "result": "-00h 30m 00.00s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   -0.5,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "-30m 00.00s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   -0.5,
+   "HH:MM",
+   2,
+   "+-"
+  ],
+  "result": "-00:30"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   -0.5,
+   "HH:MM",
+   0,
+   ""
+  ],
+  "result": "-00:30"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   -0.5,
+   "HHMM",
+   1,
+   "+-"
+  ],
+  "result": "-00h 30.0m"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "",
+   2,
+   ""
+  ],
+  "result": "-0° 30’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "",
+   2,
+   "+/-"
+  ],
+  "result": "-0° 30’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "",
+   2,
+   "B"
+  ],
+  "result": "0° 30’ 00.00” BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "",
+   2,
+   "L"
+  ],
+  "result": "0° 30’ 00.00” LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "",
+   2,
+   "LON"
+  ],
+  "result": "0° 30’ 00.00”W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "",
+   2,
+   "LAT"
+  ],
+  "result": "0° 30’ 00.00”S"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "DDMMSS",
+   2,
+   ""
+  ],
+  "result": "-00° 30’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "DDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "-00° 30’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "DDMMSS",
+   2,
+   "B"
+  ],
+  "result": "00° 30’ 00.00” BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "DDMMSS",
+   2,
+   "L"
+  ],
+  "result": "00° 30’ 00.00” LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "DDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "00° 30’ 00.00”W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "DDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "00° 30’ 00.00”S"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "DDDMMSS",
+   2,
+   ""
+  ],
+  "result": "-000° 30’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "DDDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "-000° 30’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "DDDMMSS",
+   2,
+   "B"
+  ],
+  "result": "000° 30’ 00.00” BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "DDDMMSS",
+   2,
+   "L"
+  ],
+  "result": "000° 30’ 00.00” LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "DDDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "000° 30’ 00.00”W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "DDDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "000° 30’ 00.00”S"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "[D]",
+   2,
+   ""
+  ],
+  "result": "-0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "[D]",
+   2,
+   "+/-"
+  ],
+  "result": "-0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "[D]",
+   2,
+   "B"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "[D]",
+   2,
+   "L"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "[D]",
+   2,
+   "LON"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "[D]",
+   2,
+   "LAT"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "[M]",
+   2,
+   ""
+  ],
+  "result": "-30"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "[M]",
+   2,
+   "+/-"
+  ],
+  "result": "-30"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "[M]",
+   2,
+   "B"
+  ],
+  "result": "30"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "[M]",
+   2,
+   "L"
+  ],
+  "result": "30"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "[M]",
+   2,
+   "LON"
+  ],
+  "result": "30"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "[M]",
+   2,
+   "LAT"
+  ],
+  "result": "30"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "[S]",
+   2,
+   ""
+  ],
+  "result": "-0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "[S]",
+   2,
+   "+/-"
+  ],
+  "result": "-0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "[S]",
+   2,
+   "B"
+  ],
+  "result": "0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "[S]",
+   2,
+   "L"
+  ],
+  "result": "0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "[S]",
+   2,
+   "LON"
+  ],
+  "result": "0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "[S]",
+   2,
+   "LAT"
+  ],
+  "result": "0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "D",
+   2,
+   ""
+  ],
+  "result": "-0° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "D",
+   2,
+   "+/-"
+  ],
+  "result": "-0° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "D",
+   2,
+   "B"
+  ],
+  "result": "0°  BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "D",
+   2,
+   "L"
+  ],
+  "result": "0°  LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "D",
+   2,
+   "LON"
+  ],
+  "result": "0° W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "D",
+   2,
+   "LAT"
+  ],
+  "result": "0° S"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "MSS",
+   2,
+   ""
+  ],
+  "result": "-30’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "MSS",
+   2,
+   "+/-"
+  ],
+  "result": "-30’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "MSS",
+   2,
+   "B"
+  ],
+  "result": "30’ 00.00” BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "MSS",
+   2,
+   "L"
+  ],
+  "result": "30’ 00.00” LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "MSS",
+   2,
+   "LON"
+  ],
+  "result": "30’ 00.00”W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "MSS",
+   2,
+   "LAT"
+  ],
+  "result": "30’ 00.00”S"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "DMS",
+   2,
+   ""
+  ],
+  "result": "-0° 30’ 0.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "DMS",
+   2,
+   "+/-"
+  ],
+  "result": "-0° 30’ 0.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "DMS",
+   2,
+   "B"
+  ],
+  "result": "0° 30’ 0.00” BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "DMS",
+   2,
+   "L"
+  ],
+  "result": "0° 30’ 0.00” LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "DMS",
+   2,
+   "LON"
+  ],
+  "result": "0° 30’ 0.00”W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "DMS",
+   2,
+   "LAT"
+  ],
+  "result": "0° 30’ 0.00”S"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "SS",
+   2,
+   ""
+  ],
+  "result": "-00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "SS",
+   2,
+   "+/-"
+  ],
+  "result": "-00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "SS",
+   2,
+   "B"
+  ],
+  "result": "00.00” BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "SS",
+   2,
+   "L"
+  ],
+  "result": "00.00” LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "SS",
+   2,
+   "LON"
+  ],
+  "result": "00.00”W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -0.5,
+   "SS",
+   2,
+   "LAT"
+  ],
+  "result": "00.00”S"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   -0.5,
+   "DDMMSS",
+   2,
+   "+-"
+  ],
+  "result": "-0° 30’ 0.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   -0.5,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "-30’ 0.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   -0.5,
+   "SS",
+   2,
+   "+-"
+  ],
+  "result": "-0.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   -0.5,
+   "BBBT",
+   2,
+   "+-"
+  ],
+  "result": "-0° 30’ 0.00” BB"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   -0.5,
+   "LULS",
+   2,
+   "+-"
+  ],
+  "result": "-0° 30’ 0.00” LS"
+ },
+ {
+  "fn": "roundTo",
+  "args": [
+   -0.5,
+   3
+  ],
+  "result": "-0.5"
+ },
+ {
+  "fn": "mod",
+  "args": [
+   -500.0,
+   360.0
+  ],
+  "result": 220.0
+ },
+ {
+  "fn": "trunc",
+  "args": [
+   -0.5,
+   3
+  ],
+  "result": -0.5
+ },
+ {
+  "fn": "roundUp",
+  "args": [
+   -0.5,
+   2
+  ],
+  "result": -0.5
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   12.999999,
+   "HH:MM:SS",
+   2,
+   "+-"
+  ],
+  "result": "+13:00:00.00"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   12.999999,
+   "HHMMSS",
+   2,
+   "+-"
+  ],
+  "result": "+13h 00m 00.00s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   12.999999,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "+00m 00.00s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   12.999999,
+   "HH:MM",
+   2,
+   "+-"
+  ],
+  "result": "+13:00"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   12.999999,
+   "HH:MM",
+   0,
+   ""
+  ],
+  "result": "13:00"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   12.999999,
+   "HHMM",
+   1,
+   "+-"
+  ],
+  "result": "+13h 00.0m"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "",
+   2,
+   ""
+  ],
+  "result": "13° 00’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "",
+   2,
+   "+/-"
+  ],
+  "result": "+13° 00’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "",
+   2,
+   "B"
+  ],
+  "result": "13° 00’ 60.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "",
+   2,
+   "L"
+  ],
+  "result": "13° 00’ 60.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "",
+   2,
+   "LON"
+  ],
+  "result": "13° 00’ 60.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "",
+   2,
+   "LAT"
+  ],
+  "result": "13° 00’ 60.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "DDMMSS",
+   2,
+   ""
+  ],
+  "result": "13° 00’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "DDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "+13° 00’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "DDMMSS",
+   2,
+   "B"
+  ],
+  "result": "13° 00’ 60.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "DDMMSS",
+   2,
+   "L"
+  ],
+  "result": "13° 00’ 60.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "DDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "13° 00’ 60.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "DDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "13° 00’ 60.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "DDDMMSS",
+   2,
+   ""
+  ],
+  "result": "013° 00’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "DDDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "+013° 00’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "DDDMMSS",
+   2,
+   "B"
+  ],
+  "result": "013° 00’ 60.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "DDDMMSS",
+   2,
+   "L"
+  ],
+  "result": "013° 00’ 60.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "DDDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "013° 00’ 60.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "DDDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "013° 00’ 60.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "[D]",
+   2,
+   ""
+  ],
+  "result": "13"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "[D]",
+   2,
+   "+/-"
+  ],
+  "result": "+13"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "[D]",
+   2,
+   "B"
+  ],
+  "result": "13"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "[D]",
+   2,
+   "L"
+  ],
+  "result": "13"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "[D]",
+   2,
+   "LON"
+  ],
+  "result": "13"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "[D]",
+   2,
+   "LAT"
+  ],
+  "result": "13"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "[M]",
+   2,
+   ""
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "[M]",
+   2,
+   "+/-"
+  ],
+  "result": "+0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "[M]",
+   2,
+   "B"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "[M]",
+   2,
+   "L"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "[M]",
+   2,
+   "LON"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "[M]",
+   2,
+   "LAT"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "[S]",
+   2,
+   ""
+  ],
+  "result": "60.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "[S]",
+   2,
+   "+/-"
+  ],
+  "result": "+60.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "[S]",
+   2,
+   "B"
+  ],
+  "result": "60.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "[S]",
+   2,
+   "L"
+  ],
+  "result": "60.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "[S]",
+   2,
+   "LON"
+  ],
+  "result": "60.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "[S]",
+   2,
+   "LAT"
+  ],
+  "result": "60.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "D",
+   2,
+   ""
+  ],
+  "result": "13° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "D",
+   2,
+   "+/-"
+  ],
+  "result": "+13° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "D",
+   2,
+   "B"
+  ],
+  "result": "13°  BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "D",
+   2,
+   "L"
+  ],
+  "result": "13°  LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "D",
+   2,
+   "LON"
+  ],
+  "result": "13° E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "D",
+   2,
+   "LAT"
+  ],
+  "result": "13° N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "MSS",
+   2,
+   ""
+  ],
+  "result": "0’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "MSS",
+   2,
+   "+/-"
+  ],
+  "result": "+0’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "MSS",
+   2,
+   "B"
+  ],
+  "result": "0’ 60.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "MSS",
+   2,
+   "L"
+  ],
+  "result": "0’ 60.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "MSS",
+   2,
+   "LON"
+  ],
+  "result": "0’ 60.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "MSS",
+   2,
+   "LAT"
+  ],
+  "result": "0’ 60.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "DMS",
+   2,
+   ""
+  ],
+  "result": "13° 0’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "DMS",
+   2,
+   "+/-"
+  ],
+  "result": "+13° 0’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "DMS",
+   2,
+   "B"
+  ],
+  "result": "13° 0’ 60.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "DMS",
+   2,
+   "L"
+  ],
+  "result": "13° 0’ 60.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "DMS",
+   2,
+   "LON"
+  ],
+  "result": "13° 0’ 60.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "DMS",
+   2,
+   "LAT"
+  ],
+  "result": "13° 0’ 60.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "SS",
+   2,
+   ""
+  ],
+  "result": "60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "SS",
+   2,
+   "+/-"
+  ],
+  "result": "+60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "SS",
+   2,
+   "B"
+  ],
+  "result": "60.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "SS",
+   2,
+   "L"
+  ],
+  "result": "60.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "SS",
+   2,
+   "LON"
+  ],
+  "result": "60.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   12.999999,
+   "SS",
+   2,
+   "LAT"
+  ],
+  "result": "60.00”N"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   12.999999,
+   "DDMMSS",
+   2,
+   "+-"
+  ],
+  "result": "+13° 0’ 0.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   12.999999,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "+0’ 0.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   12.999999,
+   "SS",
+   2,
+   "+-"
+  ],
+  "result": "+0.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   12.999999,
+   "BBBT",
+   2,
+   "+-"
+  ],
+  "result": "+13° 0’ 0.00” BT"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   12.999999,
+   "LULS",
+   2,
+   "+-"
+  ],
+  "result": "+13° 0’ 0.00” LU"
+ },
+ {
+  "fn": "roundTo",
+  "args": [
+   12.999999,
+   3
+  ],
+  "result": "13.0"
+ },
+ {
+  "fn": "mod",
+  "args": [
+   12999.999000000002,
+   360.0
+  ],
+  "result": 39.999000000001615
+ },
+ {
+  "fn": "trunc",
+  "args": [
+   12.999999,
+   3
+  ],
+  "result": 12.999
+ },
+ {
+  "fn": "roundUp",
+  "args": [
+   12.999999,
+   2
+  ],
+  "result": 13.0
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   23.9999999,
+   "HH:MM:SS",
+   2,
+   "+-"
+  ],
+  "result": "+24:00:00.00"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   23.9999999,
+   "HHMMSS",
+   2,
+   "+-"
+  ],
+  "result": "+24h 00m 00.00s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   23.9999999,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "+00m 00.00s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   23.9999999,
+   "HH:MM",
+   2,
+   "+-"
+  ],
+  "result": "+24:00"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   23.9999999,
+   "HH:MM",
+   0,
+   ""
+  ],
+  "result": "24:00"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   23.9999999,
+   "HHMM",
+   1,
+   "+-"
+  ],
+  "result": "+24h 00.0m"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "",
+   2,
+   ""
+  ],
+  "result": "24° 00’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "",
+   2,
+   "+/-"
+  ],
+  "result": "+24° 00’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "",
+   2,
+   "B"
+  ],
+  "result": "24° 00’ 60.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "",
+   2,
+   "L"
+  ],
+  "result": "24° 00’ 60.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "",
+   2,
+   "LON"
+  ],
+  "result": "24° 00’ 60.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "",
+   2,
+   "LAT"
+  ],
+  "result": "24° 00’ 60.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "DDMMSS",
+   2,
+   ""
+  ],
+  "result": "24° 00’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "DDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "+24° 00’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "DDMMSS",
+   2,
+   "B"
+  ],
+  "result": "24° 00’ 60.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "DDMMSS",
+   2,
+   "L"
+  ],
+  "result": "24° 00’ 60.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "DDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "24° 00’ 60.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "DDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "24° 00’ 60.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "DDDMMSS",
+   2,
+   ""
+  ],
+  "result": "024° 00’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "DDDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "+024° 00’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "DDDMMSS",
+   2,
+   "B"
+  ],
+  "result": "024° 00’ 60.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "DDDMMSS",
+   2,
+   "L"
+  ],
+  "result": "024° 00’ 60.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "DDDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "024° 00’ 60.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "DDDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "024° 00’ 60.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "[D]",
+   2,
+   ""
+  ],
+  "result": "24"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "[D]",
+   2,
+   "+/-"
+  ],
+  "result": "+24"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "[D]",
+   2,
+   "B"
+  ],
+  "result": "24"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "[D]",
+   2,
+   "L"
+  ],
+  "result": "24"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "[D]",
+   2,
+   "LON"
+  ],
+  "result": "24"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "[D]",
+   2,
+   "LAT"
+  ],
+  "result": "24"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "[M]",
+   2,
+   ""
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "[M]",
+   2,
+   "+/-"
+  ],
+  "result": "+0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "[M]",
+   2,
+   "B"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "[M]",
+   2,
+   "L"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "[M]",
+   2,
+   "LON"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "[M]",
+   2,
+   "LAT"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "[S]",
+   2,
+   ""
+  ],
+  "result": "60.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "[S]",
+   2,
+   "+/-"
+  ],
+  "result": "+60.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "[S]",
+   2,
+   "B"
+  ],
+  "result": "60.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "[S]",
+   2,
+   "L"
+  ],
+  "result": "60.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "[S]",
+   2,
+   "LON"
+  ],
+  "result": "60.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "[S]",
+   2,
+   "LAT"
+  ],
+  "result": "60.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "D",
+   2,
+   ""
+  ],
+  "result": "24° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "D",
+   2,
+   "+/-"
+  ],
+  "result": "+24° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "D",
+   2,
+   "B"
+  ],
+  "result": "24°  BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "D",
+   2,
+   "L"
+  ],
+  "result": "24°  LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "D",
+   2,
+   "LON"
+  ],
+  "result": "24° E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "D",
+   2,
+   "LAT"
+  ],
+  "result": "24° N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "MSS",
+   2,
+   ""
+  ],
+  "result": "0’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "MSS",
+   2,
+   "+/-"
+  ],
+  "result": "+0’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "MSS",
+   2,
+   "B"
+  ],
+  "result": "0’ 60.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "MSS",
+   2,
+   "L"
+  ],
+  "result": "0’ 60.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "MSS",
+   2,
+   "LON"
+  ],
+  "result": "0’ 60.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "MSS",
+   2,
+   "LAT"
+  ],
+  "result": "0’ 60.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "DMS",
+   2,
+   ""
+  ],
+  "result": "24° 0’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "DMS",
+   2,
+   "+/-"
+  ],
+  "result": "+24° 0’ 60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "DMS",
+   2,
+   "B"
+  ],
+  "result": "24° 0’ 60.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "DMS",
+   2,
+   "L"
+  ],
+  "result": "24° 0’ 60.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "DMS",
+   2,
+   "LON"
+  ],
+  "result": "24° 0’ 60.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "DMS",
+   2,
+   "LAT"
+  ],
+  "result": "24° 0’ 60.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "SS",
+   2,
+   ""
+  ],
+  "result": "60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "SS",
+   2,
+   "+/-"
+  ],
+  "result": "+60.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "SS",
+   2,
+   "B"
+  ],
+  "result": "60.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "SS",
+   2,
+   "L"
+  ],
+  "result": "60.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "SS",
+   2,
+   "LON"
+  ],
+  "result": "60.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   23.9999999,
+   "SS",
+   2,
+   "LAT"
+  ],
+  "result": "60.00”N"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   23.9999999,
+   "DDMMSS",
+   2,
+   "+-"
+  ],
+  "result": "+24° 0’ 0.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   23.9999999,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "+0’ 0.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   23.9999999,
+   "SS",
+   2,
+   "+-"
+  ],
+  "result": "+0.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   23.9999999,
+   "BBBT",
+   2,
+   "+-"
+  ],
+  "result": "+24° 0’ 0.00” BT"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   23.9999999,
+   "LULS",
+   2,
+   "+-"
+  ],
+  "result": "+24° 0’ 0.00” LU"
+ },
+ {
+  "fn": "roundTo",
+  "args": [
+   23.9999999,
+   3
+  ],
+  "result": "24.0"
+ },
+ {
+  "fn": "mod",
+  "args": [
+   23999.9999,
+   360.0
+  ],
+  "result": 239.9998999999989
+ },
+ {
+  "fn": "trunc",
+  "args": [
+   23.9999999,
+   3
+  ],
+  "result": 23.999
+ },
+ {
+  "fn": "roundUp",
+  "args": [
+   23.9999999,
+   2
+  ],
+  "result": 24.0
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   -7.25,
+   "HH:MM:SS",
+   2,
+   "+-"
+  ],
+  "result": "-07:15:00.00"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   -7.25,
+   "HHMMSS",
+   2,
+   "+-"
+  ],
+  "result": "-07h 15m 00.00s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   -7.25,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "-15m 00.00s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   -7.25,
+   "HH:MM",
+   2,
+   "+-"
+  ],
+  "result": "-07:15"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   -7.25,
+   "HH:MM",
+   0,
+   ""
+  ],
+  "result": "-07:15"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   -7.25,
+   "HHMM",
+   1,
+   "+-"
+  ],
+  "result": "-07h 15.0m"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "",
+   2,
+   ""
+  ],
+  "result": "-7° 15’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "",
+   2,
+   "+/-"
+  ],
+  "result": "-7° 15’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "",
+   2,
+   "B"
+  ],
+  "result": "7° 15’ 00.00” BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "",
+   2,
+   "L"
+  ],
+  "result": "7° 15’ 00.00” LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "",
+   2,
+   "LON"
+  ],
+  "result": "7° 15’ 00.00”W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "",
+   2,
+   "LAT"
+  ],
+  "result": "7° 15’ 00.00”S"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "DDMMSS",
+   2,
+   ""
+  ],
+  "result": "-07° 15’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "DDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "-07° 15’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "DDMMSS",
+   2,
+   "B"
+  ],
+  "result": "07° 15’ 00.00” BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "DDMMSS",
+   2,
+   "L"
+  ],
+  "result": "07° 15’ 00.00” LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "DDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "07° 15’ 00.00”W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "DDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "07° 15’ 00.00”S"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "DDDMMSS",
+   2,
+   ""
+  ],
+  "result": "-007° 15’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "DDDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "-007° 15’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "DDDMMSS",
+   2,
+   "B"
+  ],
+  "result": "007° 15’ 00.00” BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "DDDMMSS",
+   2,
+   "L"
+  ],
+  "result": "007° 15’ 00.00” LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "DDDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "007° 15’ 00.00”W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "DDDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "007° 15’ 00.00”S"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "[D]",
+   2,
+   ""
+  ],
+  "result": "-7"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "[D]",
+   2,
+   "+/-"
+  ],
+  "result": "-7"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "[D]",
+   2,
+   "B"
+  ],
+  "result": "7"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "[D]",
+   2,
+   "L"
+  ],
+  "result": "7"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "[D]",
+   2,
+   "LON"
+  ],
+  "result": "7"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "[D]",
+   2,
+   "LAT"
+  ],
+  "result": "7"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "[M]",
+   2,
+   ""
+  ],
+  "result": "-15"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "[M]",
+   2,
+   "+/-"
+  ],
+  "result": "-15"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "[M]",
+   2,
+   "B"
+  ],
+  "result": "15"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "[M]",
+   2,
+   "L"
+  ],
+  "result": "15"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "[M]",
+   2,
+   "LON"
+  ],
+  "result": "15"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "[M]",
+   2,
+   "LAT"
+  ],
+  "result": "15"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "[S]",
+   2,
+   ""
+  ],
+  "result": "-0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "[S]",
+   2,
+   "+/-"
+  ],
+  "result": "-0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "[S]",
+   2,
+   "B"
+  ],
+  "result": "0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "[S]",
+   2,
+   "L"
+  ],
+  "result": "0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "[S]",
+   2,
+   "LON"
+  ],
+  "result": "0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "[S]",
+   2,
+   "LAT"
+  ],
+  "result": "0.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "D",
+   2,
+   ""
+  ],
+  "result": "-7° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "D",
+   2,
+   "+/-"
+  ],
+  "result": "-7° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "D",
+   2,
+   "B"
+  ],
+  "result": "7°  BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "D",
+   2,
+   "L"
+  ],
+  "result": "7°  LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "D",
+   2,
+   "LON"
+  ],
+  "result": "7° W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "D",
+   2,
+   "LAT"
+  ],
+  "result": "7° S"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "MSS",
+   2,
+   ""
+  ],
+  "result": "-15’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "MSS",
+   2,
+   "+/-"
+  ],
+  "result": "-15’ 00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "MSS",
+   2,
+   "B"
+  ],
+  "result": "15’ 00.00” BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "MSS",
+   2,
+   "L"
+  ],
+  "result": "15’ 00.00” LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "MSS",
+   2,
+   "LON"
+  ],
+  "result": "15’ 00.00”W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "MSS",
+   2,
+   "LAT"
+  ],
+  "result": "15’ 00.00”S"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "DMS",
+   2,
+   ""
+  ],
+  "result": "-7° 15’ 0.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "DMS",
+   2,
+   "+/-"
+  ],
+  "result": "-7° 15’ 0.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "DMS",
+   2,
+   "B"
+  ],
+  "result": "7° 15’ 0.00” BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "DMS",
+   2,
+   "L"
+  ],
+  "result": "7° 15’ 0.00” LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "DMS",
+   2,
+   "LON"
+  ],
+  "result": "7° 15’ 0.00”W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "DMS",
+   2,
+   "LAT"
+  ],
+  "result": "7° 15’ 0.00”S"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "SS",
+   2,
+   ""
+  ],
+  "result": "-00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "SS",
+   2,
+   "+/-"
+  ],
+  "result": "-00.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "SS",
+   2,
+   "B"
+  ],
+  "result": "00.00” BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "SS",
+   2,
+   "L"
+  ],
+  "result": "00.00” LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "SS",
+   2,
+   "LON"
+  ],
+  "result": "00.00”W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -7.25,
+   "SS",
+   2,
+   "LAT"
+  ],
+  "result": "00.00”S"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   -7.25,
+   "DDMMSS",
+   2,
+   "+-"
+  ],
+  "result": "-7° 15’ 0.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   -7.25,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "-15’ 0.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   -7.25,
+   "SS",
+   2,
+   "+-"
+  ],
+  "result": "-0.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   -7.25,
+   "BBBT",
+   2,
+   "+-"
+  ],
+  "result": "-7° 15’ 0.00” BB"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   -7.25,
+   "LULS",
+   2,
+   "+-"
+  ],
+  "result": "-7° 15’ 0.00” LS"
+ },
+ {
+  "fn": "roundTo",
+  "args": [
+   -7.25,
+   3
+  ],
+  "result": "-7.25"
+ },
+ {
+  "fn": "mod",
+  "args": [
+   -7250.0,
+   360.0
+  ],
+  "result": 310.0
+ },
+ {
+  "fn": "trunc",
+  "args": [
+   -7.25,
+   3
+  ],
+  "result": -7.25
+ },
+ {
+  "fn": "roundUp",
+  "args": [
+   -7.25,
+   2
+  ],
+  "result": -7.25
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   106.8456,
+   "HH:MM:SS",
+   2,
+   "+-"
+  ],
+  "result": "+106:50:44.16"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   106.8456,
+   "HHMMSS",
+   2,
+   "+-"
+  ],
+  "result": "+106h 50m 44.16s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   106.8456,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "+50m 44.16s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   106.8456,
+   "HH:MM",
+   2,
+   "+-"
+  ],
+  "result": "+106:50"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   106.8456,
+   "HH:MM",
+   0,
+   ""
+  ],
+  "result": "106:51"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   106.8456,
+   "HHMM",
+   1,
+   "+-"
+  ],
+  "result": "+106h 50.7m"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "",
+   2,
+   ""
+  ],
+  "result": "106° 50’ 44.16”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "",
+   2,
+   "+/-"
+  ],
+  "result": "+106° 50’ 44.16”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "",
+   2,
+   "B"
+  ],
+  "result": "106° 50’ 44.16” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "",
+   2,
+   "L"
+  ],
+  "result": "106° 50’ 44.16” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "",
+   2,
+   "LON"
+  ],
+  "result": "106° 50’ 44.16”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "",
+   2,
+   "LAT"
+  ],
+  "result": "106° 50’ 44.16”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "DDMMSS",
+   2,
+   ""
+  ],
+  "result": "106° 50’ 44.16”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "DDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "+106° 50’ 44.16”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "DDMMSS",
+   2,
+   "B"
+  ],
+  "result": "106° 50’ 44.16” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "DDMMSS",
+   2,
+   "L"
+  ],
+  "result": "106° 50’ 44.16” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "DDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "106° 50’ 44.16”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "DDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "106° 50’ 44.16”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "DDDMMSS",
+   2,
+   ""
+  ],
+  "result": "106° 50’ 44.16”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "DDDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "+106° 50’ 44.16”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "DDDMMSS",
+   2,
+   "B"
+  ],
+  "result": "106° 50’ 44.16” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "DDDMMSS",
+   2,
+   "L"
+  ],
+  "result": "106° 50’ 44.16” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "DDDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "106° 50’ 44.16”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "DDDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "106° 50’ 44.16”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "[D]",
+   2,
+   ""
+  ],
+  "result": "106"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "[D]",
+   2,
+   "+/-"
+  ],
+  "result": "+106"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "[D]",
+   2,
+   "B"
+  ],
+  "result": "106"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "[D]",
+   2,
+   "L"
+  ],
+  "result": "106"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "[D]",
+   2,
+   "LON"
+  ],
+  "result": "106"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "[D]",
+   2,
+   "LAT"
+  ],
+  "result": "106"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "[M]",
+   2,
+   ""
+  ],
+  "result": "50"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "[M]",
+   2,
+   "+/-"
+  ],
+  "result": "+50"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "[M]",
+   2,
+   "B"
+  ],
+  "result": "50"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "[M]",
+   2,
+   "L"
+  ],
+  "result": "50"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "[M]",
+   2,
+   "LON"
+  ],
+  "result": "50"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "[M]",
+   2,
+   "LAT"
+  ],
+  "result": "50"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "[S]",
+   2,
+   ""
+  ],
+  "result": "44.16"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "[S]",
+   2,
+   "+/-"
+  ],
+  "result": "+44.16"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "[S]",
+   2,
+   "B"
+  ],
+  "result": "44.16"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "[S]",
+   2,
+   "L"
+  ],
+  "result": "44.16"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "[S]",
+   2,
+   "LON"
+  ],
+  "result": "44.16"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "[S]",
+   2,
+   "LAT"
+  ],
+  "result": "44.16"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "D",
+   2,
+   ""
+  ],
+  "result": "106° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "D",
+   2,
+   "+/-"
+  ],
+  "result": "+106° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "D",
+   2,
+   "B"
+  ],
+  "result": "106°  BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "D",
+   2,
+   "L"
+  ],
+  "result": "106°  LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "D",
+   2,
+   "LON"
+  ],
+  "result": "106° E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "D",
+   2,
+   "LAT"
+  ],
+  "result": "106° N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "MSS",
+   2,
+   ""
+  ],
+  "result": "50’ 44.16”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "MSS",
+   2,
+   "+/-"
+  ],
+  "result": "+50’ 44.16”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "MSS",
+   2,
+   "B"
+  ],
+  "result": "50’ 44.16” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "MSS",
+   2,
+   "L"
+  ],
+  "result": "50’ 44.16” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "MSS",
+   2,
+   "LON"
+  ],
+  "result": "50’ 44.16”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "MSS",
+   2,
+   "LAT"
+  ],
+  "result": "50’ 44.16”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "DMS",
+   2,
+   ""
+  ],
+  "result": "106° 50’ 44.16”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "DMS",
+   2,
+   "+/-"
+  ],
+  "result": "+106° 50’ 44.16”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "DMS",
+   2,
+   "B"
+  ],
+  "result": "106° 50’ 44.16” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "DMS",
+   2,
+   "L"
+  ],
+  "result": "106° 50’ 44.16” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "DMS",
+   2,
+   "LON"
+  ],
+  "result": "106° 50’ 44.16”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "DMS",
+   2,
+   "LAT"
+  ],
+  "result": "106° 50’ 44.16”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "SS",
+   2,
+   ""
+  ],
+  "result": "44.16”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "SS",
+   2,
+   "+/-"
+  ],
+  "result": "+44.16”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "SS",
+   2,
+   "B"
+  ],
+  "result": "44.16” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "SS",
+   2,
+   "L"
+  ],
+  "result": "44.16” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "SS",
+   2,
+   "LON"
+  ],
+  "result": "44.16”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   106.8456,
+   "SS",
+   2,
+   "LAT"
+  ],
+  "result": "44.16”N"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   106.8456,
+   "DDMMSS",
+   2,
+   "+-"
+  ],
+  "result": "+106° 50’ 44.16”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   106.8456,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "+50’ 44.16”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   106.8456,
+   "SS",
+   2,
+   "+-"
+  ],
+  "result": "+44.16”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   106.8456,
+   "BBBT",
+   2,
+   "+-"
+  ],
+  "result": "+106° 50’ 44.16” BT"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   106.8456,
+   "LULS",
+   2,
+   "+-"
+  ],
+  "result": "+106° 50’ 44.16” LU"
+ },
+ {
+  "fn": "roundTo",
+  "args": [
+   106.8456,
+   3
+  ],
+  "result": "106.846"
+ },
+ {
+  "fn": "mod",
+  "args": [
+   106845.6,
+   360.0
+  ],
+  "result": 285.6000000000058
+ },
+ {
+  "fn": "trunc",
+  "args": [
+   106.8456,
+   3
+  ],
+  "result": 106.845
+ },
+ {
+  "fn": "roundUp",
+  "args": [
+   106.8456,
+   2
+  ],
+  "result": 106.85
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   -6.1754,
+   "HH:MM:SS",
+   2,
+   "+-"
+  ],
+  "result": "-06:10:31.44"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   -6.1754,
+   "HHMMSS",
+   2,
+   "+-"
+  ],
+  "result": "-06h 10m 31.44s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   -6.1754,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "-10m 31.44s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   -6.1754,
+   "HH:MM",
+   2,
+   "+-"
+  ],
+  "result": "-06:10"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   -6.1754,
+   "HH:MM",
+   0,
+   ""
+  ],
+  "result": "-06:11"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   -6.1754,
+   "HHMM",
+   1,
+   "+-"
+  ],
+  "result": "-06h 10.5m"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "",
+   2,
+   ""
+  ],
+  "result": "-6° 10’ 31.44”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "",
+   2,
+   "+/-"
+  ],
+  "result": "-6° 10’ 31.44”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "",
+   2,
+   "B"
+  ],
+  "result": "6° 10’ 31.44” BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "",
+   2,
+   "L"
+  ],
+  "result": "6° 10’ 31.44” LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "",
+   2,
+   "LON"
+  ],
+  "result": "6° 10’ 31.44”W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "",
+   2,
+   "LAT"
+  ],
+  "result": "6° 10’ 31.44”S"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "DDMMSS",
+   2,
+   ""
+  ],
+  "result": "-06° 10’ 31.44”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "DDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "-06° 10’ 31.44”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "DDMMSS",
+   2,
+   "B"
+  ],
+  "result": "06° 10’ 31.44” BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "DDMMSS",
+   2,
+   "L"
+  ],
+  "result": "06° 10’ 31.44” LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "DDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "06° 10’ 31.44”W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "DDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "06° 10’ 31.44”S"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "DDDMMSS",
+   2,
+   ""
+  ],
+  "result": "-006° 10’ 31.44”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "DDDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "-006° 10’ 31.44”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "DDDMMSS",
+   2,
+   "B"
+  ],
+  "result": "006° 10’ 31.44” BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "DDDMMSS",
+   2,
+   "L"
+  ],
+  "result": "006° 10’ 31.44” LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "DDDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "006° 10’ 31.44”W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "DDDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "006° 10’ 31.44”S"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "[D]",
+   2,
+   ""
+  ],
+  "result": "-6"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "[D]",
+   2,
+   "+/-"
+  ],
+  "result": "-6"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "[D]",
+   2,
+   "B"
+  ],
+  "result": "6"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "[D]",
+   2,
+   "L"
+  ],
+  "result": "6"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "[D]",
+   2,
+   "LON"
+  ],
+  "result": "6"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "[D]",
+   2,
+   "LAT"
+  ],
+  "result": "6"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "[M]",
+   2,
+   ""
+  ],
+  "result": "-10"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "[M]",
+   2,
+   "+/-"
+  ],
+  "result": "-10"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "[M]",
+   2,
+   "B"
+  ],
+  "result": "10"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "[M]",
+   2,
+   "L"
+  ],
+  "result": "10"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "[M]",
+   2,
+   "LON"
+  ],
+  "result": "10"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "[M]",
+   2,
+   "LAT"
+  ],
+  "result": "10"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "[S]",
+   2,
+   ""
+  ],
+  "result": "-31.44"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "[S]",
+   2,
+   "+/-"
+  ],
+  "result": "-31.44"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "[S]",
+   2,
+   "B"
+  ],
+  "result": "31.44"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "[S]",
+   2,
+   "L"
+  ],
+  "result": "31.44"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "[S]",
+   2,
+   "LON"
+  ],
+  "result": "31.44"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "[S]",
+   2,
+   "LAT"
+  ],
+  "result": "31.44"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "D",
+   2,
+   ""
+  ],
+  "result": "-6° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "D",
+   2,
+   "+/-"
+  ],
+  "result": "-6° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "D",
+   2,
+   "B"
+  ],
+  "result": "6°  BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "D",
+   2,
+   "L"
+  ],
+  "result": "6°  LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "D",
+   2,
+   "LON"
+  ],
+  "result": "6° W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "D",
+   2,
+   "LAT"
+  ],
+  "result": "6° S"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "MSS",
+   2,
+   ""
+  ],
+  "result": "-10’ 31.44”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "MSS",
+   2,
+   "+/-"
+  ],
+  "result": "-10’ 31.44”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "MSS",
+   2,
+   "B"
+  ],
+  "result": "10’ 31.44” BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "MSS",
+   2,
+   "L"
+  ],
+  "result": "10’ 31.44” LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "MSS",
+   2,
+   "LON"
+  ],
+  "result": "10’ 31.44”W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "MSS",
+   2,
+   "LAT"
+  ],
+  "result": "10’ 31.44”S"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "DMS",
+   2,
+   ""
+  ],
+  "result": "-6° 10’ 31.44”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "DMS",
+   2,
+   "+/-"
+  ],
+  "result": "-6° 10’ 31.44”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "DMS",
+   2,
+   "B"
+  ],
+  "result": "6° 10’ 31.44” BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "DMS",
+   2,
+   "L"
+  ],
+  "result": "6° 10’ 31.44” LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "DMS",
+   2,
+   "LON"
+  ],
+  "result": "6° 10’ 31.44”W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "DMS",
+   2,
+   "LAT"
+  ],
+  "result": "6° 10’ 31.44”S"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "SS",
+   2,
+   ""
+  ],
+  "result": "-31.44”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "SS",
+   2,
+   "+/-"
+  ],
+  "result": "-31.44”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "SS",
+   2,
+   "B"
+  ],
+  "result": "31.44” BB"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "SS",
+   2,
+   "L"
+  ],
+  "result": "31.44” LS"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "SS",
+   2,
+   "LON"
+  ],
+  "result": "31.44”W"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   -6.1754,
+   "SS",
+   2,
+   "LAT"
+  ],
+  "result": "31.44”S"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   -6.1754,
+   "DDMMSS",
+   2,
+   "+-"
+  ],
+  "result": "-6° 10’ 31.44”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   -6.1754,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "-10’ 31.44”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   -6.1754,
+   "SS",
+   2,
+   "+-"
+  ],
+  "result": "-31.44”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   -6.1754,
+   "BBBT",
+   2,
+   "+-"
+  ],
+  "result": "-6° 10’ 31.44” BB"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   -6.1754,
+   "LULS",
+   2,
+   "+-"
+  ],
+  "result": "-6° 10’ 31.44” LS"
+ },
+ {
+  "fn": "roundTo",
+  "args": [
+   -6.1754,
+   3
+  ],
+  "result": "-6.175"
+ },
+ {
+  "fn": "mod",
+  "args": [
+   -6175.4,
+   360.0
+  ],
+  "result": 304.60000000000036
+ },
+ {
+  "fn": "trunc",
+  "args": [
+   -6.1754,
+   3
+  ],
+  "result": -6.175
+ },
+ {
+  "fn": "roundUp",
+  "args": [
+   -6.1754,
+   2
+  ],
+  "result": -6.17
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   359.99999,
+   "HH:MM:SS",
+   2,
+   "+-"
+  ],
+  "result": "+359:59:59.96"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   359.99999,
+   "HHMMSS",
+   2,
+   "+-"
+  ],
+  "result": "+359h 59m 59.96s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   359.99999,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "+59m 59.96s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   359.99999,
+   "HH:MM",
+   2,
+   "+-"
+  ],
+  "result": "+359:59"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   359.99999,
+   "HH:MM",
+   0,
+   ""
+  ],
+  "result": "360:00"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   359.99999,
+   "HHMM",
+   1,
+   "+-"
+  ],
+  "result": "+360h 00.0m"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "",
+   2,
+   ""
+  ],
+  "result": "359° 59’ 59.96”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "",
+   2,
+   "+/-"
+  ],
+  "result": "+359° 59’ 59.96”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "",
+   2,
+   "B"
+  ],
+  "result": "359° 59’ 59.96” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "",
+   2,
+   "L"
+  ],
+  "result": "359° 59’ 59.96” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "",
+   2,
+   "LON"
+  ],
+  "result": "359° 59’ 59.96”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "",
+   2,
+   "LAT"
+  ],
+  "result": "359° 59’ 59.96”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "DDMMSS",
+   2,
+   ""
+  ],
+  "result": "359° 59’ 59.96”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "DDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "+359° 59’ 59.96”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "DDMMSS",
+   2,
+   "B"
+  ],
+  "result": "359° 59’ 59.96” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "DDMMSS",
+   2,
+   "L"
+  ],
+  "result": "359° 59’ 59.96” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "DDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "359° 59’ 59.96”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "DDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "359° 59’ 59.96”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "DDDMMSS",
+   2,
+   ""
+  ],
+  "result": "359° 59’ 59.96”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "DDDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "+359° 59’ 59.96”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "DDDMMSS",
+   2,
+   "B"
+  ],
+  "result": "359° 59’ 59.96” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "DDDMMSS",
+   2,
+   "L"
+  ],
+  "result": "359° 59’ 59.96” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "DDDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "359° 59’ 59.96”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "DDDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "359° 59’ 59.96”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "[D]",
+   2,
+   ""
+  ],
+  "result": "359"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "[D]",
+   2,
+   "+/-"
+  ],
+  "result": "+359"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "[D]",
+   2,
+   "B"
+  ],
+  "result": "359"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "[D]",
+   2,
+   "L"
+  ],
+  "result": "359"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "[D]",
+   2,
+   "LON"
+  ],
+  "result": "359"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "[D]",
+   2,
+   "LAT"
+  ],
+  "result": "359"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "[M]",
+   2,
+   ""
+  ],
+  "result": "59"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "[M]",
+   2,
+   "+/-"
+  ],
+  "result": "+59"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "[M]",
+   2,
+   "B"
+  ],
+  "result": "59"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "[M]",
+   2,
+   "L"
+  ],
+  "result": "59"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "[M]",
+   2,
+   "LON"
+  ],
+  "result": "59"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "[M]",
+   2,
+   "LAT"
+  ],
+  "result": "59"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "[S]",
+   2,
+   ""
+  ],
+  "result": "59.96"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "[S]",
+   2,
+   "+/-"
+  ],
+  "result": "+59.96"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "[S]",
+   2,
+   "B"
+  ],
+  "result": "59.96"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "[S]",
+   2,
+   "L"
+  ],
+  "result": "59.96"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "[S]",
+   2,
+   "LON"
+  ],
+  "result": "59.96"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "[S]",
+   2,
+   "LAT"
+  ],
+  "result": "59.96"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "D",
+   2,
+   ""
+  ],
+  "result": "359° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "D",
+   2,
+   "+/-"
+  ],
+  "result": "+359° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "D",
+   2,
+   "B"
+  ],
+  "result": "359°  BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "D",
+   2,
+   "L"
+  ],
+  "result": "359°  LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "D",
+   2,
+   "LON"
+  ],
+  "result": "359° E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "D",
+   2,
+   "LAT"
+  ],
+  "result": "359° N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "MSS",
+   2,
+   ""
+  ],
+  "result": "59’ 59.96”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "MSS",
+   2,
+   "+/-"
+  ],
+  "result": "+59’ 59.96”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "MSS",
+   2,
+   "B"
+  ],
+  "result": "59’ 59.96” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "MSS",
+   2,
+   "L"
+  ],
+  "result": "59’ 59.96” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "MSS",
+   2,
+   "LON"
+  ],
+  "result": "59’ 59.96”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "MSS",
+   2,
+   "LAT"
+  ],
+  "result": "59’ 59.96”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "DMS",
+   2,
+   ""
+  ],
+  "result": "359° 59’ 59.96”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "DMS",
+   2,
+   "+/-"
+  ],
+  "result": "+359° 59’ 59.96”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "DMS",
+   2,
+   "B"
+  ],
+  "result": "359° 59’ 59.96” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "DMS",
+   2,
+   "L"
+  ],
+  "result": "359° 59’ 59.96” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "DMS",
+   2,
+   "LON"
+  ],
+  "result": "359° 59’ 59.96”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "DMS",
+   2,
+   "LAT"
+  ],
+  "result": "359° 59’ 59.96”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "SS",
+   2,
+   ""
+  ],
+  "result": "59.96”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "SS",
+   2,
+   "+/-"
+  ],
+  "result": "+59.96”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "SS",
+   2,
+   "B"
+  ],
+  "result": "59.96” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "SS",
+   2,
+   "L"
+  ],
+  "result": "59.96” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "SS",
+   2,
+   "LON"
+  ],
+  "result": "59.96”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   359.99999,
+   "SS",
+   2,
+   "LAT"
+  ],
+  "result": "59.96”N"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   359.99999,
+   "DDMMSS",
+   2,
+   "+-"
+  ],
+  "result": "+359° 59’ 59.96”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   359.99999,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "+59’ 59.96”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   359.99999,
+   "SS",
+   2,
+   "+-"
+  ],
+  "result": "+59.96”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   359.99999,
+   "BBBT",
+   2,
+   "+-"
+  ],
+  "result": "+359° 59’ 59.96” BT"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   359.99999,
+   "LULS",
+   2,
+   "+-"
+  ],
+  "result": "+359° 59’ 59.96” LU"
+ },
+ {
+  "fn": "roundTo",
+  "args": [
+   359.99999,
+   3
+  ],
+  "result": "360.0"
+ },
+ {
+  "fn": "mod",
+  "args": [
+   359999.99000000005,
+   360.0
+  ],
+  "result": 359.9900000000489
+ },
+ {
+  "fn": "trunc",
+  "args": [
+   359.99999,
+   3
+  ],
+  "result": 359.999
+ },
+ {
+  "fn": "roundUp",
+  "args": [
+   359.99999,
+   2
+  ],
+  "result": 360.0
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   1.0049999,
+   "HH:MM:SS",
+   2,
+   "+-"
+  ],
+  "result": "+01:00:18.00"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   1.0049999,
+   "HHMMSS",
+   2,
+   "+-"
+  ],
+  "result": "+01h 00m 18.00s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   1.0049999,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "+00m 18.00s"
+ },
+ {
+  "fn": "dhhms",
+  "args": [
+   1.0049999,
+   "HH:MM",
+   2,
+   "+-"
+  ],
+  "result": "+01:00"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   1.0049999,
+   "HH:MM",
+   0,
+   ""
+  ],
+  "result": "01:00"
+ },
+ {
+  "fn": "dhhm",
+  "args": [
+   1.0049999,
+   "HHMM",
+   1,
+   "+-"
+  ],
+  "result": "+01h 00.3m"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "",
+   2,
+   ""
+  ],
+  "result": "1° 00’ 18.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "",
+   2,
+   "+/-"
+  ],
+  "result": "+1° 00’ 18.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "",
+   2,
+   "B"
+  ],
+  "result": "1° 00’ 18.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "",
+   2,
+   "L"
+  ],
+  "result": "1° 00’ 18.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "",
+   2,
+   "LON"
+  ],
+  "result": "1° 00’ 18.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "",
+   2,
+   "LAT"
+  ],
+  "result": "1° 00’ 18.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "DDMMSS",
+   2,
+   ""
+  ],
+  "result": "01° 00’ 18.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "DDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "+01° 00’ 18.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "DDMMSS",
+   2,
+   "B"
+  ],
+  "result": "01° 00’ 18.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "DDMMSS",
+   2,
+   "L"
+  ],
+  "result": "01° 00’ 18.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "DDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "01° 00’ 18.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "DDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "01° 00’ 18.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "DDDMMSS",
+   2,
+   ""
+  ],
+  "result": "001° 00’ 18.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "DDDMMSS",
+   2,
+   "+/-"
+  ],
+  "result": "+001° 00’ 18.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "DDDMMSS",
+   2,
+   "B"
+  ],
+  "result": "001° 00’ 18.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "DDDMMSS",
+   2,
+   "L"
+  ],
+  "result": "001° 00’ 18.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "DDDMMSS",
+   2,
+   "LON"
+  ],
+  "result": "001° 00’ 18.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "DDDMMSS",
+   2,
+   "LAT"
+  ],
+  "result": "001° 00’ 18.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "[D]",
+   2,
+   ""
+  ],
+  "result": "1"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "[D]",
+   2,
+   "+/-"
+  ],
+  "result": "+1"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "[D]",
+   2,
+   "B"
+  ],
+  "result": "1"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "[D]",
+   2,
+   "L"
+  ],
+  "result": "1"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "[D]",
+   2,
+   "LON"
+  ],
+  "result": "1"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "[D]",
+   2,
+   "LAT"
+  ],
+  "result": "1"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "[M]",
+   2,
+   ""
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "[M]",
+   2,
+   "+/-"
+  ],
+  "result": "+0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "[M]",
+   2,
+   "B"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "[M]",
+   2,
+   "L"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "[M]",
+   2,
+   "LON"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "[M]",
+   2,
+   "LAT"
+  ],
+  "result": "0"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "[S]",
+   2,
+   ""
+  ],
+  "result": "18.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "[S]",
+   2,
+   "+/-"
+  ],
+  "result": "+18.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "[S]",
+   2,
+   "B"
+  ],
+  "result": "18.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "[S]",
+   2,
+   "L"
+  ],
+  "result": "18.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "[S]",
+   2,
+   "LON"
+  ],
+  "result": "18.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "[S]",
+   2,
+   "LAT"
+  ],
+  "result": "18.00"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "D",
+   2,
+   ""
+  ],
+  "result": "1° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "D",
+   2,
+   "+/-"
+  ],
+  "result": "+1° "
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "D",
+   2,
+   "B"
+  ],
+  "result": "1°  BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "D",
+   2,
+   "L"
+  ],
+  "result": "1°  LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "D",
+   2,
+   "LON"
+  ],
+  "result": "1° E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "D",
+   2,
+   "LAT"
+  ],
+  "result": "1° N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "MSS",
+   2,
+   ""
+  ],
+  "result": "0’ 18.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "MSS",
+   2,
+   "+/-"
+  ],
+  "result": "+0’ 18.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "MSS",
+   2,
+   "B"
+  ],
+  "result": "0’ 18.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "MSS",
+   2,
+   "L"
+  ],
+  "result": "0’ 18.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "MSS",
+   2,
+   "LON"
+  ],
+  "result": "0’ 18.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "MSS",
+   2,
+   "LAT"
+  ],
+  "result": "0’ 18.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "DMS",
+   2,
+   ""
+  ],
+  "result": "1° 0’ 18.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "DMS",
+   2,
+   "+/-"
+  ],
+  "result": "+1° 0’ 18.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "DMS",
+   2,
+   "B"
+  ],
+  "result": "1° 0’ 18.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "DMS",
+   2,
+   "L"
+  ],
+  "result": "1° 0’ 18.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "DMS",
+   2,
+   "LON"
+  ],
+  "result": "1° 0’ 18.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "DMS",
+   2,
+   "LAT"
+  ],
+  "result": "1° 0’ 18.00”N"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "SS",
+   2,
+   ""
+  ],
+  "result": "18.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "SS",
+   2,
+   "+/-"
+  ],
+  "result": "+18.00”"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "SS",
+   2,
+   "B"
+  ],
+  "result": "18.00” BT"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "SS",
+   2,
+   "L"
+  ],
+  "result": "18.00” LU"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "SS",
+   2,
+   "LON"
+  ],
+  "result": "18.00”E"
+ },
+ {
+  "fn": "dddms",
+  "args": [
+   1.0049999,
+   "SS",
+   2,
+   "LAT"
+  ],
+  "result": "18.00”N"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   1.0049999,
+   "DDMMSS",
+   2,
+   "+-"
+  ],
+  "result": "+1° 0’ 18.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   1.0049999,
+   "MMSS",
+   2,
+   "+-"
+  ],
+  "result": "+0’ 18.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   1.0049999,
+   "SS",
+   2,
+   "+-"
+  ],
+  "result": "+18.00”"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   1.0049999,
+   "BBBT",
+   2,
+   "+-"
+  ],
+  "result": "+1° 0’ 18.00” BT"
+ },
+ {
+  "fn": "dddms2",
+  "args": [
+   1.0049999,
+   "LULS",
+   2,
+   "+-"
+  ],
+  "result": "+1° 0’ 18.00” LU"
+ },
+ {
+  "fn": "roundTo",
+  "args": [
+   1.0049999,
+   3
+  ],
+  "result": "1.005"
+ },
+ {
+  "fn": "mod",
+  "args": [
+   1004.9999,
+   360.0
+  ],
+  "result": 284.9999
+ },
+ {
+  "fn": "trunc",
+  "args": [
+   1.0049999,
+   3
+  ],
+  "result": 1.004
+ },
+ {
+  "fn": "roundUp",
+  "args": [
+   1.0049999,
+   2
+  ],
+  "result": 1.01
+ },
+ {
+  "fn": "interp5",
+  "args": [
+   1.0,
+   2.5,
+   4.75,
+   7.5,
+   11.0,
+   0
+  ],
+  "result": 4.75
+ },
+ {
+  "fn": "interp5Angle",
+  "args": [
+   350.0,
+   355.5,
+   1.25,
+   7.5,
+   13.0,
+   0
+  ],
+  "result": 1.25
+ },
+ {
+  "fn": "interp5",
+  "args": [
+   1.0,
+   2.5,
+   4.75,
+   7.5,
+   11.0,
+   1
+  ],
+  "result": 2.5
+ },
+ {
+  "fn": "interp5Angle",
+  "args": [
+   350.0,
+   355.5,
+   1.25,
+   7.5,
+   13.0,
+   1
+  ],
+  "result": 6.083333333333333
+ },
+ {
+  "fn": "interp5",
+  "args": [
+   1.0,
+   2.5,
+   4.75,
+   7.5,
+   11.0,
+   2
+  ],
+  "result": 0.22916666666666666
+ },
+ {
+  "fn": "interp5Angle",
+  "args": [
+   350.0,
+   355.5,
+   1.25,
+   7.5,
+   13.0,
+   2
+  ],
+  "result": 0.3125
+ },
+ {
+  "fn": "interp5",
+  "args": [
+   1.0,
+   2.5,
+   4.75,
+   7.5,
+   11.0,
+   3
+  ],
+  "result": 0.0
+ },
+ {
+  "fn": "interp5Angle",
+  "args": [
+   350.0,
+   355.5,
+   1.25,
+   7.5,
+   13.0,
+   3
+  ],
+  "result": -0.08333333333333333
+ },
+ {
+  "fn": "interp5",
+  "args": [
+   1.0,
+   2.5,
+   4.75,
+   7.5,
+   11.0,
+   4
+  ],
+  "result": 0.020833333333333332
+ },
+ {
+  "fn": "interp5Angle",
+  "args": [
+   350.0,
+   355.5,
+   1.25,
+   7.5,
+   13.0,
+   4
+  ],
+  "result": -0.0625
+ }
+]

@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "source": {
+    "package": "persis_times",
+    "version": "1.0.47",
+    "url": "https://pub.dev/packages/persis_times/versions/1.0.47"
+  },
+  "totalCases": 16073,
+  "areas": {
+    "astro": {
+      "file": "astro.json",
+      "cases": 4454
+    },
+    "base": {
+      "file": "base.json",
+      "cases": 1370
+    },
+    "extras": {
+      "file": "extras.json",
+      "cases": 1023
+    },
+    "hisab": {
+      "file": "hisab.json",
+      "cases": 1498
+    },
+    "lunar": {
+      "file": "lunar.json",
+      "cases": 517
+    },
+    "meeus": {
+      "file": "meeus.json",
+      "cases": 3718
+    },
+    "salat": {
+      "file": "salat.json",
+      "cases": 2982
+    },
+    "solar": {
+      "file": "solar.json",
+      "cases": 511
+    }
+  }
+}

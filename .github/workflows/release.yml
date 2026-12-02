@@ -1,0 +1,40 @@
+name: Release
+
+# Rilis: git tag v<versi-persis_times>[-r<n>] && git push origin <tag>
+# Aset: persis-times-fixtures-<tag>.tar.gz (manifest.json + *.json, tanpa folder) dan SHA256SUMS.
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cocokkan tag dengan versi sumber di manifest.json
+        run: |
+          TAG="${GITHUB_REF_NAME#v}"
+          VER="$(jq -r .source.version manifest.json)"
+          if [ "${TAG%%-r*}" != "$VER" ]; then
+            echo "Tag ($GITHUB_REF_NAME) tidak cocok dengan persis_times $VER di manifest.json"; exit 1
+          fi
+      - name: Bangun tarball reproducible
+        run: |
+          NAME="persis-times-fixtures-${GITHUB_REF_NAME}.tar.gz"
+          cp manifest.json fixtures/
+          tar --sort=name --owner=0 --group=0 --numeric-owner --mtime=@0 -C fixtures -cf - . | gzip -n -9 > "$NAME"
+          sha256sum "$NAME" fixtures/*.json > SHA256SUMS
+          sed -i 's# fixtures/# #' SHA256SUMS
+          cat SHA256SUMS
+          echo "NAME=$NAME" >> "$GITHUB_ENV"
+      - name: Buat GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" "$NAME" SHA256SUMS \
+            --title "Fixture persis_times ${GITHUB_REF_NAME}" \
+            --notes "Fixture paritas dari package Dart persis_times $(jq -r .source.version manifest.json): $(jq -r .totalCases manifest.json) kasus. Lihat README untuk format dan aturan perbandingan."
