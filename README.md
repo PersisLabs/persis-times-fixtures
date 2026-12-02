@@ -14,6 +14,7 @@ Port yang sudah memakai fixture ini:
 | Bahasa | Repo | Status |
 |---|---|---|
 | JavaScript/TypeScript | [PersisLabs/falak-libs](https://github.com/PersisLabs/falak-libs/tree/main/packages/persis-times) (`@persislabs/persis-times`) | lolos semua area |
+| PHP 8.6+ | [PersisLabs/persis-times-php](https://github.com/PersisLabs/persis-times-php) (`persislabs/persis-times`) | lolos semua area |
 
 ## Mengambil fixture
 
