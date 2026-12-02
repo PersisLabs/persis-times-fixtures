@@ -1,7 +1,7 @@
 // Generator fixture paritas gerhana Bulan: LunarEclipseService (lBesselian, lunarEclipseGlobal,
 // lunarEclipseLocal, lunarEclipseGlobalRangeHijri, lunarEclipseLocalRangeHijri).
 // Model Dart tidak punya toJson, jadi diserialisasi eksplisit di sini.
-// Jalankan: cd tools/parity && dart run bin/gen_lunar.dart
+// Jalankan dari root repo: ./generate.sh (atau: cd generator && dart run bin/gen_lunar.dart)
 // ignore_for_file: implementation_imports
 import 'package:persis_times/persis_times.dart';
 import 'package:persis_times/src/model/lunar_eclipse/lunar_besselian_result.dart';

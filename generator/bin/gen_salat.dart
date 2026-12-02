@@ -1,6 +1,6 @@
 // Generator fixture paritas waktu salat, kalender Hijriah, ephemeris Matahari & Bulan:
 // PrayerMethod, WaktuSalat, SalatService, CalendarService, SunService, MoonService.
-// Jalankan: cd tools/parity && dart run bin/gen_salat.dart
+// Jalankan dari root repo: ./generate.sh (atau: cd generator && dart run bin/gen_salat.dart)
 // ignore_for_file: implementation_imports
 import 'package:persis_times/persis_times.dart';
 import 'package:persis_times/src/core/prayer/waktu_salat.dart';

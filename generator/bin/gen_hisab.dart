@@ -1,6 +1,6 @@
 // Generator fixture paritas kiblat & hisab awal bulan:
 // ArahKiblat, QiblaService, HisabAwalBulanService, PetaVisibilitasService.
-// Jalankan: cd tools/parity && dart run bin/gen_hisab.dart
+// Jalankan dari root repo: ./generate.sh (atau: cd generator && dart run bin/gen_hisab.dart)
 // ignore_for_file: implementation_imports
 import 'package:persis_times/persis_times.dart';
 import 'package:persis_times/src/core/qibla/arah_kiblat.dart';

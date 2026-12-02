@@ -1,7 +1,7 @@
 // Generator fixture paritas rumus level APLIKASI (src/extras): visibility engine, Kastner,
 // Vincenty (jarak safar), kurva visib, hari raya/Ramadan, fase Bulan setahun, lingkaran
 // kontak gerhana Bulan. Sumber Dart = salinan/ekstrak file aplikasi di lib/app/.
-// Jalankan: cd tools/parity && dart run bin/gen_extras.dart
+// Jalankan dari root repo: ./generate.sh (atau: cd generator && dart run bin/gen_extras.dart)
 import 'package:persis_times/persis_times.dart';
 import 'package:persis_times_parity/app/hari_raya.dart' as hr;
 import 'package:persis_times_parity/app/jarak_safar.dart' as js;

@@ -1,6 +1,6 @@
 // Generator fixture paritas tumpukan presisi tinggi (VSOP87D + ELPMPP02):
 // NutationAndObliquity, SunFunction, MoonLongitude/MoonLatitude/MoonDistance, MoonFunction.
-// Jalankan: cd tools/parity && dart run bin/gen_astro.dart
+// Jalankan dari root repo: ./generate.sh (atau: cd generator && dart run bin/gen_astro.dart)
 // ignore_for_file: implementation_imports
 import 'package:persis_times/persis_times.dart';
 import 'package:persis_times/src/core/astronomy/moon_distance.dart';

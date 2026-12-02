@@ -1,5 +1,5 @@
 // Generator fixture paritas SolarEclipseService (gerhana Matahari: Besselian, global, lokal, range Hijriah).
-// Jalankan: cd tools/parity && dart run bin/gen_solar.dart
+// Jalankan dari root repo: ./generate.sh (atau: cd generator && dart run bin/gen_solar.dart)
 // ignore_for_file: implementation_imports
 import 'package:persis_times/persis_times.dart';
 import 'package:persis_times/src/model/solar_eclipse/solar_besselian_result.dart';
