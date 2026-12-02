@@ -1,0 +1,13 @@
+version: 2
+updates:
+  # Dependency pub `persis_times` sengaja tidak dipantau: versinya dipin, dan menaikkannya berarti
+  # rilis fixture baru (lihat "Versi & rilis" di README).
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: daily
+      time: "05:00"
+      timezone: Asia/Jakarta
+    labels: [dependencies, github-actions]
+    commit-message:
+      prefix: "chore(ci)"
