@@ -17,6 +17,7 @@ Port yang sudah memakai fixture ini:
 | PHP 8.2+ | [PersisLabs/persis-times-php](https://github.com/PersisLabs/persis-times-php) (`persislabs/persis-times`) | lolos semua area |
 | Java 17+ (Kotlin, Android) | [PersisLabs/persis-times-java](https://github.com/PersisLabs/persis-times-java) (`io.github.persislabs:persis-times`) | lolos semua area |
 | Go 1.26+ | [PersisLabs/persis-times-go](https://github.com/PersisLabs/persis-times-go) (`github.com/PersisLabs/persis-times-go`) | lolos semua area |
+| Rust 1.85+ | [PersisLabs/persis-times-rust](https://github.com/PersisLabs/persis-times-rust) (`persis-times`) | lolos semua area |
 
 ## Mengambil fixture
 
